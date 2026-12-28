@@ -9,7 +9,11 @@ Chào mừng bạn đến với hệ thống tài liệu **Kindoo** — nền t�
 
 ## Cấu trúc tài liệu
 
-Tài liệu được chia thành **3 phần chính**:
+Tài liệu được chia thành **4 phần chính**:
+
+### 📕 Hướng dẫn sử dụng KinDoo
+
+Hướng dẫn dành cho **người dùng KinDoo**: quản trị viên, trưởng phòng và nhân viên. Gồm các phần Tổ chức, Khách hàng, CRM và Gửi tin. [Mở hướng dẫn](./huong-dan-kindoo/README.md)
 
 ### 📘 Odoo Modules
 
