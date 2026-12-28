@@ -18,6 +18,7 @@ Làm theo thứ tự, vì bước sau cần dữ liệu của bước trước:
 4. [Tạo vai trò riêng nếu cần](to-chuc/vai-tro.md)
 5. [Xem lại cấu hình CRM có sẵn](crm/cai-dat-crm.md) và [theo dõi đội bán hàng](crm/doi-ban-hang.md)
 6. Nếu gửi SMS, ZNS: [kết nối tài khoản gửi và lấy mẫu tin](gui-tin/cau-hinh-va-mau-tin.md)
+7. Nếu gọi khách qua tổng đài: [kết nối tổng đài và gán máy nhánh](tong-dai/ket-noi-tong-dai.md)
 
 ### Nhân viên kinh doanh
 
@@ -27,6 +28,13 @@ Làm theo thứ tự, vì bước sau cần dữ liệu của bước trước:
 4. [Tạo và xử lý Lead](crm/lead.md), [lên lịch việc cần làm](crm/viec-va-hoat-dong.md)
 5. [Nhận Lead được chia tự động](crm/nhan-lead-tu-dong.md)
 6. [Theo dõi Opportunity trên Pipeline](crm/opportunity-va-pipeline.md)
+7. [Khai máy nhánh và gọi khách](tong-dai/may-nhanh-va-goi.md)
+
+### Mọi nhân viên
+
+1. [Xem và làm việc của mình](cong-viec/viec-cua-toi.md)
+2. [Giao việc cho đồng nghiệp](cong-viec/giao-viec.md)
+3. [Đặt lời nhắc, tạo việc lặp lại](cong-viec/nhac-viec-va-viec-lap.md)
 
 ### Nhân viên marketing
 
@@ -49,6 +57,8 @@ Làm theo thứ tự, vì bước sau cần dữ liệu của bước trước:
 | Khách hàng | [Danh sách và tạo khách hàng](khach-hang/danh-sach-va-tao-khach.md) · [Hồ sơ khách hàng](khach-hang/ho-so-khach.md) · [Khách trùng và chuyển người phụ trách](khach-hang/khach-trung-va-chuyen-phu-trach.md) · [Bảo vệ dữ liệu khách hàng](khach-hang/cai-dat-bao-ve-du-lieu.md) · [Ngành khách hàng](khach-hang/cai-dat-nganh.md) |
 | CRM | [Lead](crm/lead.md) · [Việc cần làm và hoạt động](crm/viec-va-hoat-dong.md) · [Opportunity và Pipeline](crm/opportunity-va-pipeline.md) · [Nhận Lead tự động](crm/nhan-lead-tu-dong.md) · [Quản lý đội bán hàng](crm/quan-ly-doi.md) · [Đội bán hàng](crm/doi-ban-hang.md) · [Cài đặt CRM](crm/cai-dat-crm.md) · [Báo cáo](crm/bao-cao.md) |
 | Gửi tin | [Kết nối tài khoản gửi và lấy mẫu tin](gui-tin/cau-hinh-va-mau-tin.md) · [Danh bạ và nhóm nhận tin](gui-tin/danh-ba.md) · [Soạn và gửi chiến dịch](gui-tin/soan-chien-dich.md) · [Theo dõi tin đã gửi](gui-tin/theo-doi.md) |
+| Công việc | [Việc của tôi](cong-viec/viec-cua-toi.md) · [Giao việc và theo dõi](cong-viec/giao-viec.md) · [Nhắc việc và việc lặp lại](cong-viec/nhac-viec-va-viec-lap.md) |
+| Tổng đài | [Kết nối tổng đài và gán máy nhánh](tong-dai/ket-noi-tong-dai.md) · [Máy nhánh và gọi khách](tong-dai/may-nhanh-va-goi.md) · [Nhật ký cuộc gọi](tong-dai/nhat-ky-cuoc-goi.md) |
 
 ## Thuật ngữ
 
@@ -81,6 +91,10 @@ Làm theo thứ tự, vì bước sau cần dữ liệu của bước trước:
 | Brandname | Tên thương hiệu hiện ở chỗ người gửi của tin SMS, đăng ký với nhà cung cấp. |
 | ZNS | Tin Zalo gửi tới số điện thoại của khách theo mẫu Zalo đã duyệt. Một số màn hình ghi là ZBS. |
 | Mẫu tin | Nội dung tin đã được nhà cung cấp hoặc Zalo duyệt, có các biến để điền tên, mã đơn… |
+| Người giao việc | Người tạo một việc trong **Công việc**; đổi được hạn, mức ưu tiên và người phụ trách. |
+| Chuỗi công việc | Lịch để phần mềm tự tạo lại một việc theo ngày, tuần hoặc tháng. |
+| Máy nhánh (extension) | Số nội bộ của từng nhân viên trên tổng đài, ví dụ 101. |
+| CDR | Bản ghi kết quả cuộc gọi do tổng đài gửi về: ai gọi ai, lúc nào, bao lâu. |
 
 ## Quy ước trong tài liệu
 
