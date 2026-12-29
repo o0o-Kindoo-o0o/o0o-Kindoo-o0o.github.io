@@ -44,7 +44,7 @@ Khi người nhận làm xong, bạn có thông báo "Công việc bạn giao đ
 **Ai làm:** người giao việc.
 
 1. Bấm tên việc để mở chi tiết, kéo xuống ô **Vận hành**.
-2. Đổi mức ưu tiên: chọn mức rồi bấm **Lưu ưu tiên**. Ô này ghi bằng tiếng Anh: `LOW` là thấp, `NORMAL` bình thường, `HIGH` cao, `URGENT` khẩn cấp.
+2. Đổi mức ưu tiên: chọn **Thấp**, **Bình thường**, **Cao** hoặc **Khẩn cấp**, rồi bấm **Lưu ưu tiên**.
 3. Đổi hạn: bấm **Đổi hạn chót**, chọn ngày giờ, bấm **Xong**, rồi **Lưu hạn chót**.
 
 ![Ô Vận hành](../images/cong-viec/van-hanh.webp)
@@ -101,6 +101,10 @@ Việc bán hàng (gọi điện, gửi báo giá, gặp mặt) nên lên lịch
 
 ## Xem việc của cả nhóm
 
-**Ai làm:** Quản trị viên, Chủ sở hữu.
+**Ai làm:** trưởng phòng, Quản trị viên, Chủ sở hữu.
 
-Tab **Việc của nhóm** có việc của mọi người trong phạm vi bạn quản lý. Bấm một việc để xem người phụ trách và chi tiết; dùng ô **Trạng thái** để lọc.
+Tab **Việc của nhóm** có việc của mọi người trong phạm vi bạn quản lý: trưởng phòng xem phòng mình và các phòng con, Quản trị viên và Chủ sở hữu xem cả công ty. Cột **Người xử lý** ghi ai đang phụ trách, hoặc **Chưa giao**. Dùng ô **Trạng thái** để lọc.
+
+![Tab Việc của nhóm](../images/cong-viec/viec-cua-nhom.webp)
+
+Mỗi dòng chỉ có các nút bạn được dùng. Quản trị viên không có nút **Bắt đầu xử lý** ở việc của người khác.

@@ -17,7 +17,7 @@ Các trang này nằm ở menu **Callcenter** → **Cấu hình tổng đài** v
 ## Thêm kết nối tổng đài
 
 1. Mở **Callcenter** → **Cấu hình tổng đài**, bấm **Thêm Nhà Cung Cấp**.
-2. Ở **Nhà cung cấp tổng đài (PBX Provider)**, chọn **SoftPhone (Abenla / Softphone.vn)**. Các nhà cung cấp ghi "Scaffold Ready" chưa dùng được.
+2. **Nhà cung cấp tổng đài (PBX Provider)** là **SoftPhone (Abenla / Softphone.vn)**, hiện là nhà cung cấp duy nhất dùng được.
 3. Điền thông tin tổng đài cấp cho công ty:
 
 | Ô | Điền gì |
@@ -37,6 +37,15 @@ Các trang này nằm ở menu **Callcenter** → **Cấu hình tổng đài** v
 ![Danh sách kết nối](../images/tong-dai/danh-sach-ket-noi.webp)
 
 Địa chỉ phải là `https://` và truy cập được từ Internet. Địa chỉ `http://` hoặc địa chỉ trong mạng nội bộ bị từ chối.
+
+### Khai địa chỉ nhận kết quả cho tổng đài
+
+Tổng đài cần biết gửi kết quả cuộc gọi về đâu. Thiếu bước này, kết quả cuộc gọi đi tới chậm vài phút và cuộc gọi đến không vào nhật ký.
+
+1. Trên thẻ kết nối, ở ô **Địa chỉ nhận kết quả cuộc gọi (webhook)**, bấm biểu tượng **Sao chép địa chỉ**.
+2. Dán địa chỉ vào phần webhook trên trang quản lý của tổng đài. Mã xác thực là **API Secret** bạn đã nhập khi thêm kết nối.
+
+**Bạn sẽ thấy:** "Đã sao chép địa chỉ". Gọi vào số tổng đài một lần, cuộc gọi đến có trong [Nhật ký cuộc gọi](nhat-ky-cuoc-goi.md).
 
 ## Chọn tổng đài đang dùng
 
@@ -72,6 +81,6 @@ Máy nhánh (extension) là số nội bộ của từng người trên tổng �
 
 Trên mỗi dòng, bạn có thể gọi thử (biểu tượng điện thoại), sửa số (bút chì) hoặc xóa (thùng rác). Xóa máy nhánh thì người đó không gọi được cho tới khi có số mới.
 
-Mỗi người một số riêng. Phần mềm chưa chặn việc gán trùng số; hai người chung số thì cuộc gọi có thể ghi nhầm người.
+Mỗi người một số riêng. Gán số đang có người dùng thì phần mềm báo "Số máy nhánh này đã gán cho người khác."
 
 Nhân viên cũng tự khai được số của mình: xem [Máy nhánh và gọi khách](may-nhanh-va-goi.md#khai-máy-nhánh-của-bạn).

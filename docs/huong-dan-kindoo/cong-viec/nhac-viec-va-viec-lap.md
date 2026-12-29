@@ -23,7 +23,7 @@ sidebar_position: 3
 ![Các lời nhắc của một việc](../images/cong-viec/lich-nhac.webp)
 
 - Mỗi việc có tối đa 5 lời nhắc.
-- **Theo hạn chót** cần việc đã có hạn. Chưa có hạn thì đặt hạn trước, xem [Đổi hạn và mức ưu tiên](giao-viec.md#đổi-hạn-và-mức-ưu-tiên).
+- **Theo hạn chót** cần việc đã có hạn. Chưa có hạn thì phần mềm báo "Cần đặt hạn chót trước khi tạo nhắc việc tương đối."; đặt hạn trước, xem [Đổi hạn và mức ưu tiên](giao-viec.md#đổi-hạn-và-mức-ưu-tiên).
 - Đổi hạn thì lời nhắc theo hạn tự dời.
 
 ### Dời hoặc xóa lời nhắc
@@ -49,11 +49,13 @@ Dùng cho việc làm đều đặn: gửi báo cáo mỗi tuần, đối chiế
 |---|---|
 | **Kiểu lặp** | **Hằng ngày**, **Hằng tuần** hoặc **Hằng tháng** |
 | **Mỗi bao nhiêu kỳ** | `1` là mỗi kỳ. `2` với **Hằng tuần** là hai tuần một lần |
-| **Ngày neo** | Ngày của kỳ đầu tiên. Với **Hằng tuần**, việc lặp vào đúng thứ của ngày này; với **Hằng tháng**, đúng ngày này trong tháng |
+| **Ngày neo** | Ngày bắt đầu lịch lặp. Với **Hằng tuần**, việc lặp vào đúng thứ của ngày này; với **Hằng tháng**, đúng ngày này trong tháng |
 | **Thời gian lặp** | Giờ tạo việc |
+| **Múi giờ** | Để nguyên, trừ khi công việc theo giờ nước khác |
 | **Khi kỳ trước còn mở** | **Vẫn tạo công việc**, hoặc **Bỏ qua kỳ này** nếu việc kỳ trước chưa xong |
 
-4. Các ô còn lại đã điền sẵn, để nguyên. Bấm **Tạo chuỗi**.
+4. Ở **Mẫu công việc**, **Tiêu đề công việc** và **Người phụ trách** lấy sẵn từ việc đầu tiên. Đổi nếu các việc sau cần khác.
+5. Bấm **Tạo chuỗi**.
 
 ![Hộp Tạo chuỗi công việc](../images/cong-viec/tao-chuoi.webp)
 
@@ -61,11 +63,11 @@ Dùng cho việc làm đều đặn: gửi báo cáo mỗi tuần, đối chiế
 
 ![Chuỗi đang hoạt động](../images/cong-viec/chuoi.webp)
 
-Nên chọn **Ngày neo** từ ngày mai trở đi, để kỳ đầu tiên đúng lúc bạn muốn. Lặp hằng tháng mà tháng đó không có ngày đã chọn (ví dụ ngày 31) thì dùng ngày cuối tháng.
+**Ngày neo** đã qua thì phần mềm không tạo bù việc cho các kỳ cũ; việc đầu tiên được tạo ở kỳ sắp tới. Lặp hằng tháng mà tháng đó không có ngày đã chọn (ví dụ ngày 31) thì dùng ngày cuối tháng.
 
 ### Xem, sửa, hủy chuỗi
 
-- **Lịch sử các kỳ** cho biết kỳ nào **ĐÃ TẠO** việc, kỳ nào **BỎ QUA — CÒN VIỆC MỞ**.
+- **Lịch sử các kỳ** cho biết kỳ nào **ĐÃ TẠO** việc, kỳ nào **BỎ QUA — CÒN VIỆC MỞ**. Bấm **Mở công việc** để xem việc của kỳ đó.
 - **Chỉnh sửa chuỗi**: đổi lịch rồi bấm **Lưu thay đổi**. Chỉ các kỳ sau đổi theo.
 - **Hủy chuỗi** → **Xác nhận hủy chuỗi**: phần mềm ngừng tạo việc mới. Các việc đã tạo vẫn còn.
 

@@ -58,4 +58,5 @@ Không gọi được, hộp báo lý do:
 | "Bạn chưa được cấp quyền gọi." | Nhờ Quản trị viên bật quyền trong [vai trò](../to-chuc/vai-tro.md) |
 | "Chỉ người làm hồ sơ này mới gọi hoặc gửi tin được." | Nhờ người phụ trách gọi, hoặc nhận bàn giao hồ sơ |
 | "Hồ sơ đã đóng." | Hồ sơ đã thắng, thua hoặc bị loại, không gọi từ đây |
+| "Chưa có tổng đài đang dùng. Nhờ quản trị viên kích hoạt một kết nối." | Nhờ Quản trị viên [kích hoạt kết nối](ket-noi-tong-dai.md#chọn-tổng-đài-đang-dùng) |
 | "Tổng đài không gọi được, thử lại sau." | Thử lại sau ít phút. Vẫn lỗi thì báo Quản trị viên |

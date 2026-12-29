@@ -22,6 +22,7 @@ sidebar_position: 3
 
 - Ô **Tổng cuộc gọi**, **Tỷ lệ nghe máy**, **Tổng thời lượng** tính trên các cuộc gọi đang hiện ở trang này. **Tổng bản ghi hệ thống** là tổng số cuộc gọi bạn thấy được.
 - **Đi** là bạn gọi khách, **Đến** là khách gọi vào.
+- Số điện thoại được che bớt, ví dụ `090****101`. Tìm bằng số đầy đủ vẫn được.
 - **Tổng thời lượng** tính cả lúc đổ chuông; **Thời lượng thực** chỉ tính lúc nói chuyện.
 
 | Trạng thái | Nghĩa |

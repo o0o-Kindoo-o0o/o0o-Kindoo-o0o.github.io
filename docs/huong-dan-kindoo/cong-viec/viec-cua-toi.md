@@ -27,7 +27,13 @@ Bấm tên việc để mở chi tiết: mô tả, hạn, người phụ trách,
 
 ### Lọc danh sách
 
-Các ô phía trên danh sách lọc theo **Mức ưu tiên**, **Hạn từ**, **Hạn đến** và **Trạng thái**. Ô **Nguồn** nhận tên module viết thường: gõ `crm` để chỉ xem việc từ CRM, `task` để xem việc tạo tay. Muốn bỏ lọc ở **Mức ưu tiên** hay **Trạng thái**, chọn dòng **Xóa bộ lọc** trong ô đó.
+Các ô phía trên danh sách lọc theo:
+
+- **Loại hành động**: **Việc thường**, **Gọi điện** hoặc **Nhắn tin**.
+- **Nguồn**: **CRM** là việc từ Lead và Opportunity, **Công việc** là việc tạo tay.
+- **Mức ưu tiên**, **Hạn từ**, **Hạn đến** và **Trạng thái**.
+
+Muốn bỏ lọc ở một ô, chọn **Tất cả** trong ô đó.
 
 ## Tạo việc cho mình
 
