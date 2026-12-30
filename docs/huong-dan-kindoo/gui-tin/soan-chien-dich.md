@@ -8,7 +8,7 @@ Chiến dịch là một lần gửi cùng một nội dung cho nhiều số. G�
 
 **Mở ở:** **Gửi tin** → **Soạn chiến dịch**.
 
-**Ai làm:** Chủ sở hữu, Quản trị viên, và người có vai trò được bật quyền gửi chiến dịch (ví dụ vai trò tạo từ mẫu **Marketing**). Người chưa có quyền không thấy mục này trong menu.
+**Ai làm:** Chủ sở hữu, Quản trị viên, và người có vai trò được bật quyền gửi chiến dịch (ví dụ vai trò "Marketing" công ty tự tạo và bật các quyền của module gửi tin). Người chưa có quyền không thấy mục này trong menu.
 
 Trước khi soạn, công ty cần có [tài khoản gửi](cau-hinh-va-mau-tin.md#thêm-tài-khoản-gửi). Gửi ZNS cần thêm [mẫu tin đã lấy về](cau-hinh-va-mau-tin.md#lấy-mẫu-tin).
 
