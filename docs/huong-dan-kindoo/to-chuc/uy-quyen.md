@@ -57,7 +57,7 @@ Uỷ quyền tự kết thúc khi hết thời hạn. Muốn kết thúc sớm:
 
 **Bạn sẽ thấy:** dòng uỷ quyền đổi sang **Đã thu hồi**. Người được uỷ mất quyền ngay; lịch sử uỷ quyền vẫn được giữ.
 
-Quản trị viên cũng thu hồi được một uỷ quyền ở **Cài đặt** → **Vai trò** → **Ngoại lệ theo phòng ban** (dòng có **Nguồn cấp** là **Ủy quyền**). Xem [Ngoại lệ theo phòng ban](phan-quyen-phong-ban.md#thu-hồi-quyền).
+Quản trị viên cũng thu hồi được một uỷ quyền ở **Cài đặt** → **Vai trò** → **Ngoại lệ theo phòng ban** (dòng ghi **Uỷ quyền tạm**). Xem [Ngoại lệ theo phòng ban](phan-quyen-phong-ban.md#thu-hồi-quyền).
 
 ## Trạng thái uỷ quyền
 
