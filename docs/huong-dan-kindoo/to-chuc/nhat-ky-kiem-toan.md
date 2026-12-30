@@ -47,7 +47,7 @@ Bấm vào một dòng để xem mã sự kiện và chi tiết thêm.
 Các ô lọc ở đầu bảng:
 
 - **Tìm theo nhân sự**: gõ tên người **làm** thao tác (cột **Nhân sự**). Muốn tìm thay đổi của một người bị ảnh hưởng, xem cột **Chi tiết**.
-- **Loại nhật ký**: **Phân quyền phòng ban** (thay đổi phòng ban và phân quyền), **Bảo mật** (những lần xem thông tin nhạy cảm, nâng quyền tạm thời, đổi vai trò, đổi quy tắc bảo mật), hoặc **Tất cả loại**.
+- **Loại nhật ký**: **Phân quyền phòng ban** (thay đổi phòng ban và phân quyền), **Bảo mật** (những lần xem thông tin nhạy cảm, đổi vai trò, đổi quy tắc bảo mật), hoặc **Tất cả loại**.
 - **Tất cả hành động**: chọn một hành động cụ thể.
 - **Từ ngày**, **Đến ngày**: khoảng thời gian.
 

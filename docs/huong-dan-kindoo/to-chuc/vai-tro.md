@@ -36,26 +36,19 @@ Muốn biết vai trò nào làm được một việc, chọn việc đó ở �
 
 1. Nhập **Mã vai trò**: chữ thường không dấu, nối bằng gạch dưới, ví dụ `sales_mien_nam`. Mã không đổi được về sau.
 2. Nhập **Tên vai trò**, ví dụ "Sales miền Nam", và **Mô tả vai trò** nếu cần.
-3. Chọn **Bắt đầu từ** (bảng dưới).
-4. Bấm **Tạo vai trò**. Nếu vai trò có quyền rủi ro cao, phần mềm [hỏi lý do](#quyền-rủi-ro-cao) trước khi tạo.
+3. Chọn **Kế thừa từ** (bảng dưới).
+4. Bấm **Tạo vai trò**. Nếu vai trò nhận quyền rủi ro cao, phần mềm [hỏi lý do](#quyền-rủi-ro-cao) trước khi tạo. Kế thừa **Nhân viên** thường gặp bước này vì Nhân viên được **Xuất file** khách hàng.
 
-![Tạo vai trò từ mẫu Sales](../images/to-chuc/vai-tro-tao.webp)
+![Tạo vai trò kế thừa Nhân viên](../images/to-chuc/vai-tro-tao.webp)
 
-| Bắt đầu từ | Vai trò mới có |
+| Kế thừa từ | Vai trò mới có |
 |---|---|
-| **Trống** | Chưa có quyền nào, bạn tự bật |
-| **Vai trò mẫu** | Bộ quyền soạn sẵn theo nghề (bảng dưới) |
-| **Vai trò có sẵn** | Bản sao quyền và phạm vi của một vai trò khác. Sửa vai trò gốc về sau không đổi bản sao |
+| **Không có** | Chưa có quyền nào, bạn tự bật từng quyền |
+| **Nhân viên**, hoặc một vai trò công ty đã tạo | Mọi quyền của vai trò đó. Bạn bật thêm được, không tắt bớt được. Sửa vai trò kia về sau thì vai trò mới đổi theo |
 
-| Vai trò mẫu | Làm được gì |
-|---|---|
-| **Sales** | Làm việc với Lead, cơ hội, khách, công việc, hội thoại của mình; đánh dấu thắng, thua; xem sản phẩm |
-| **Telesale** | Gọi điện và làm việc với Lead, khách, công việc của mình |
-| **Chăm sóc khách hàng** | Trả lời hội thoại, gọi điện, cập nhật khách và công việc của mình; xem Lead |
-| **Trưởng nhóm Sales** | Như Sales nhưng cho cả phòng mình và phòng con; giao Lead, chuyển người phụ trách khách |
-| **Marketing** | Quản lý quảng cáo, gửi tin, nguồn Lead; xem Lead của cả công ty và khách mình phụ trách. Muốn thấy khách của cả công ty thì bật thêm **Quản lý mọi khách** |
-| **Kế toán** | Xem cơ hội, sản phẩm của cả công ty và khách mình phụ trách; đánh dấu thắng, thua; không tạo Lead. Muốn thấy khách của cả công ty thì bật thêm **Quản lý mọi khách** |
-| **Chỉ xem** | Chỉ xem dữ liệu của mình và xem sản phẩm |
+Muốn vai trò **nhiều quyền hơn Nhân viên**, chọn **Nhân viên** rồi bật thêm. Muốn **ít quyền hơn Nhân viên**, chọn **Không có** rồi chỉ bật những quyền cần. Chủ sở hữu, Quản trị viên, Trưởng phòng và Đối tác không có trong danh sách vì không cho vai trò khác kế thừa.
+
+Đổi hoặc bỏ sau khi tạo: mở vai trò, sửa ở ô [**Vai trò cha**](#vai-trò-cha).
 
 **Bạn sẽ thấy:** thông báo "Đã tạo vai trò mới thành công!", vai trò mới hiện trong bảng.
 
@@ -125,14 +118,15 @@ Bấm **Bỏ khỏi vai trò** thì người đó về lại vai trò **Nhân vi
 
 Dùng khi một vai trò là "như vai trò kia, cộng thêm vài quyền". Ví dụ "Trưởng nhóm miền Nam" lấy mọi quyền của "Sales miền Nam" và thêm quyền giao Lead.
 
-1. Mở vai trò con, ở ô **Vai trò cha** chọn vai trò cha. Thay đổi được lưu ngay.
+1. Khi tạo vai trò, chọn vai trò cha ở ô **Kế thừa từ**. Với vai trò đã có, mở vai trò đó rồi chọn ở ô **Vai trò cha**; thay đổi được lưu ngay.
 2. Bật thêm các quyền riêng, bấm **Lưu**.
 
 ![Vai trò có vai trò cha](../images/to-chuc/vai-tro-cha.webp)
 
-**Bạn sẽ thấy:** thông báo "Đã đổi vai trò cha.". Quyền của cha bật sẵn, bị khoá và ghi "từ Sales miền Nam".
+**Bạn sẽ thấy:** thông báo "Đã đổi vai trò cha.". Quyền của cha bật sẵn, bị khoá và ghi tên vai trò cho quyền đó: "từ Sales miền Nam", hoặc "từ Nhân viên" nếu chính Sales miền Nam cũng kế thừa quyền ấy.
 
 - Vai trò con chỉ thêm được quyền, không bớt được quyền của cha.
+- **Thấy dữ liệu của** ở mỗi module cũng theo vai trò cha. Muốn đặt riêng, chọn phạm vi khác ngay ở module đó. Muốn quay lại như cũ, chọn **Theo vai trò cha**.
 - Sửa vai trò cha thì vai trò con đổi theo. Trước khi lưu, phần mềm báo áp cho bao nhiêu vai trò con và bao nhiêu người; bấm **Vẫn lưu** để tiếp tục.
 - Đổi hoặc bỏ vai trò cha mà làm người đang giữ mất quyền, phần mềm liệt kê các quyền sẽ mất; bấm **Vẫn đổi** để tiếp tục.
 - Vai trò có sẵn trừ **Nhân viên** không làm vai trò cha được. Chuỗi cha con sâu tối đa 3 tầng.

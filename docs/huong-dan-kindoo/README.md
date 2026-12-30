@@ -72,7 +72,7 @@ Làm theo thứ tự, vì bước sau cần dữ liệu của bước trước:
 | Quản trị viên | Người quản lý cài đặt của công ty trên KinDoo: phòng ban, người dùng, phân quyền. |
 | Phạm vi dữ liệu | Dữ liệu của ai mà một người được làm việc: của mình, của một phòng, của phòng và các phòng con, hoặc của cả công ty. |
 | Vai trò | Bộ quyền giao cho một người: trong từng module bật những quyền nào, và thấy dữ liệu của ai. Mỗi người có một vai trò trong công ty. |
-| Vai trò mẫu | Vai trò soạn sẵn theo nghề (Sales, Telesale, Chăm sóc khách hàng, Trưởng nhóm Sales, Marketing, Kế toán, Chỉ xem) để tạo vai trò mới cho nhanh. Tạo xong, vai trò không đổi theo mẫu nữa. |
+| Kế thừa | Vai trò con có mọi quyền của vai trò cha và đổi theo khi vai trò cha đổi. Vai trò con chỉ bật thêm quyền, không tắt bớt được. |
 | Vai trò cha | Vai trò mà một vai trò khác lấy thêm toàn bộ quyền. Vai trò con chỉ thêm được quyền, không bớt được quyền của cha. |
 | Quyền đặc biệt | Quyền có ảnh hưởng lớn, ví dụ đánh dấu cơ hội thắng/thua. Mặc định tắt; quyền rủi ro cao phải ghi lý do khi bật. |
 | Thấy dữ liệu của | Ô chọn phạm vi của một vai trò trong một module: **Của mình**, **Phòng mình**, **Phòng mình và phòng con**, **Toàn công ty**. Dùng chung cho xem và sửa. "Của mình" là chữ khi cấu hình cho người khác; tab lọc cá nhân trong danh sách ghi "Của tôi". |
