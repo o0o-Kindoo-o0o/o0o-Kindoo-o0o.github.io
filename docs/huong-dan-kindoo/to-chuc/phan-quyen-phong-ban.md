@@ -9,7 +9,7 @@ sidebar_position: 4
 Bình thường, ai thấy dữ liệu của ai là do [vai trò](vai-tro.md) và [sơ đồ phòng ban](phong-ban.md) quyết định: nhân viên thấy việc của mình, trưởng phòng thấy việc của cả phòng và các phòng con. Trang này dùng khi cần cho một người quyền **ngoài phòng của họ**, ví dụ:
 
 - Nhân viên Marketing cần xem khách của Phòng Kinh doanh để lên chiến dịch.
-- Một người tạm phụ trách thêm một nhóm trong vài tuần.
+- Một người tạm phụ trách thêm một nhóm trong vài tuần: chọn **Làm như vai trò …** với vai trò của trưởng nhóm đó.
 
 **Mở ở:** **Cài đặt** → **Vai trò**, chọn tab **Ngoại lệ theo phòng ban**.
 
@@ -31,10 +31,9 @@ Trang có hai phần: **Cấp ngoại lệ**, và **Ngoại lệ đã cấp** li
 | Được làm gì | Người nhận làm được gì ở phòng đó |
 |---|---|
 | **Chỉ xem** | Xem CRM, khách hàng, công việc, hội thoại của phòng, không sửa được |
-| **Làm như trưởng phòng** | Xem và làm những việc trưởng phòng của phòng đó làm được |
 | **Làm như vai trò …** | Các quyền có dấu **Theo phòng ban** của một vai trò do công ty tạo, xem [trang chỉnh vai trò](vai-tro.md#chỉnh-quyền-của-vai-trò) |
 
-Cần cho một người quyền trên nhiều phòng không chung phòng cha thì cấp mỗi phòng một lần. Cần cho dùng dữ liệu cả công ty thì đổi [vai trò](nguoi-dung.md#vai-trò-hệ-thống) của người đó, không dùng ngoại lệ.
+Cần cho một người quyền trên nhiều phòng không chung phòng cha thì cấp mỗi phòng một lần. Cần cho dùng dữ liệu cả công ty thì đổi [vai trò](nguoi-dung.md#vai-trò) của người đó, không dùng ngoại lệ.
 
 Ví dụ: cho Ngô Thu Trang (Phòng Marketing) xem khách của Phòng Kinh doanh trong 30 ngày:
 
@@ -63,7 +62,7 @@ Mỗi dòng trong **Ngoại lệ đã cấp** ghi:
 - Quyền từ đâu ra: **Ngoại lệ** kèm lý do, hoặc **Uỷ quyền tạm** khi trưởng phòng [uỷ quyền](uy-quyen.md) cho người này.
 - Bên phải: nút **Thu hồi quyền** nếu đang chạy, hoặc **Đã thu hồi**, **Đã hết hạn**.
 
-Tích **Hiện cả quyền có nhờ làm trưởng phòng hoặc nhờ vai trò** để xem thêm quyền của trưởng phòng, Chủ sở hữu, Quản trị viên.
+Tích **Hiện cả quyền có nhờ làm trưởng phòng hoặc nhờ vai trò** để xem thêm phần dữ liệu của trưởng phòng, Chủ sở hữu, Quản trị viên.
 
 ![Danh sách Ngoại lệ đã cấp](../images/to-chuc/phan-quyen-danh-sach.webp)
 

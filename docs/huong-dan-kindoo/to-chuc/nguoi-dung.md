@@ -16,16 +16,16 @@ Mỗi nhân viên dùng KinDoo bằng tài khoản riêng. Quản trị viên m�
 
 Tìm người bằng ô **Tìm tên, email…**. Bấm **Đang hoạt động** hoặc **Đã khoá** để lọc theo trạng thái, **Tất cả** để bỏ lọc.
 
-## Vai trò hệ thống
+## Vai trò
 
 | Vai trò | Dùng cho |
 |---|---|
-| **Nhân viên** | Người làm việc hằng ngày: sale, marketing, trưởng nhóm. Quyền xem dữ liệu đi theo phòng ban (xem [Phòng ban](phong-ban.md)). |
+| Vai trò công ty tự tạo | Người làm việc hằng ngày, ví dụ "Nhân viên sales", "Nhân viên marketing". Công ty bạn đặt ra và bật quyền cho từng vai trò, xem [Vai trò và quyền](vai-tro.md). |
 | **Quản trị viên** | Người quản lý cài đặt của công ty: phòng ban, người dùng, phân quyền. |
 | **Chủ sở hữu** | Người đứng tên công ty, có mọi quyền của Quản trị viên. |
-| Vai trò tự tạo | Bộ quyền do công ty bạn đặt ra, ví dụ "Sales miền Nam". Xem [Vai trò và quyền](vai-tro.md). |
+| **Chưa gán vai trò** | Chưa có vai trò nào: đăng nhập được nhưng chưa làm được gì. Giao vai trò cho họ thì họ dùng được ngay. |
 
-> **Lưu ý:** trưởng phòng là **Nhân viên** được bổ nhiệm trong một phòng ban, không phải một vai trò hệ thống riêng. Xem [Bổ nhiệm trưởng phòng](phong-ban.md#bổ-nhiệm-và-hạ-cấp-trưởng-phòng).
+> **Lưu ý:** trưởng phòng là người được bổ nhiệm trong một phòng ban, không phải một vai trò; họ vẫn giữ một vai trò như mọi người. Xem [Bổ nhiệm trưởng phòng](phong-ban.md#bổ-nhiệm-và-hạ-cấp-trưởng-phòng).
 
 ## Mời người dùng
 
@@ -34,8 +34,11 @@ Tìm người bằng ô **Tìm tên, email…**. Bấm **Đang hoạt động** 
 1. Bấm **Mời người dùng**.
 2. Nhập **Địa chỉ Email** của người cần mời.
 3. Chọn **Hạn lời mời**: từ **1 ngày** tới **30 ngày**, mặc định **5 ngày**.
-4. Chọn **Vai trò hệ thống**.
-5. Bấm **Gửi lời mời**.
+4. Chọn **Phòng ban** nếu đã biết người đó làm ở đâu. Họ được đưa vào phòng ngay khi nhận lời mời.
+5. Chọn **Vai trò**. Đã chọn phòng thì ô này điền sẵn [vai trò gợi ý của phòng](phong-ban.md#vai-trò-gợi-ý-của-phòng), và bạn phải chọn một vai trò. Không chọn phòng thì để **Chưa gán vai trò** được, nhưng người đó chưa làm được gì cho tới khi bạn giao vai trò.
+6. Bấm **Gửi lời mời**.
+
+Công ty chưa có vai trò nào của riêng mình thì dưới ô này có nút **Tạo vai trò**, dẫn sang trang [Vai trò](vai-tro.md#tạo-vai-trò).
 
 ![Hộp Mời người dùng](../images/to-chuc/nguoi-dung-moi.webp)
 
@@ -53,7 +56,7 @@ Tìm người bằng ô **Tìm tên, email…**. Bấm **Đang hoạt động** 
 ## Nhận lời mời (người được mời làm)
 
 1. Mở email "Lời mời gia nhập tổ chức … trên KinDoo", bấm **Chấp nhận lời mời**.
-2. Trang **Lời mời tham gia workspace** mở ra, ghi tên công ty và vai trò. Chưa có tài khoản KinDoo thì bấm **Tạo tài khoản**. Đã có thì bấm **Đã có tài khoản? Đăng nhập**.
+2. Trang **Lời mời tham gia workspace** mở ra, ghi tên công ty và vai trò (nếu đã được giao). Chưa có tài khoản KinDoo thì bấm **Tạo tài khoản**. Đã có thì bấm **Đã có tài khoản? Đăng nhập**.
 
    ![Trang nhận lời mời](../images/to-chuc/nguoi-dung-nhan-loi-moi.webp)
 
@@ -61,14 +64,14 @@ Tìm người bằng ô **Tìm tên, email…**. Bấm **Đang hoạt động** 
 
    ![Trang tạo tài khoản](../images/to-chuc/nguoi-dung-dang-ky.webp)
 
-**Bạn sẽ thấy:** trang **Tổng quan** của công ty ngay, không cần xác minh email thêm vì đường dẫn mời đã gửi tới đúng email đó. Menu bên trái có các phần được phép dùng, ví dụ **Khách hàng**, **CRM**.
+**Bạn sẽ thấy:** trang **Tổng quan** của công ty ngay, không cần xác minh email thêm vì đường dẫn mời đã gửi tới đúng email đó. Menu bên trái có các phần mà vai trò của người đó được dùng, ví dụ **Khách hàng**, **CRM**. Chưa được giao vai trò thì menu chưa có các phần này.
 
 ## Sửa thông tin nhân viên
 
 **Ai làm:** Quản trị viên, Chủ sở hữu
 
 1. Ở dòng của người đó, bấm nút **⋯** → **Sửa thông tin**.
-2. Sửa các ô cần đổi: **Mã nhân viên** (bấm **Tự động sinh** để phần mềm cấp mã), **Chức danh / Vị trí**, **Phòng ban trực thuộc**, **Vai trò hệ thống** (gồm cả các [vai trò tự tạo](vai-tro.md#tạo-vai-trò)).
+2. Sửa các ô cần đổi: **Mã nhân viên** (bấm **Tự động sinh** để phần mềm cấp mã), **Chức danh / Vị trí**, **Phòng ban trực thuộc**, **Vai trò**.
 3. Bấm **Lưu thay đổi**.
 
 ![Menu thao tác trên một nhân viên](../images/to-chuc/nguoi-dung-thao-tac.webp)
@@ -143,7 +146,7 @@ Trước tiên, chứng minh công ty sở hữu tên miền (làm một lần):
 
 Khi tên miền ghi **Đã xác minh**, trang **Nhân viên** có nút **Tạo tài khoản**:
 
-1. Bấm **Tạo tài khoản**, nhập **Địa chỉ Email**, **Họ và tên**, chọn **Vai trò hệ thống**.
+1. Bấm **Tạo tài khoản**, nhập **Địa chỉ Email**, **Họ và tên**, chọn **Phòng ban** (không bắt buộc) và **Vai trò**.
 2. Chọn cách đưa mật khẩu: **Gửi email để người đó tự đặt mật khẩu**, hoặc **Tôi tự đưa mật khẩu** (phần mềm tự sinh hoặc bạn tự nhập).
 3. Bấm **Tạo tài khoản**. Nếu tự đưa mật khẩu, chép mật khẩu tạm ngay: đóng hộp là không xem lại được. Người đó phải đổi mật khẩu ở lần đăng nhập đầu, trong 7 ngày.
 

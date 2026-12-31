@@ -6,7 +6,7 @@ sidebar_position: 1
 
 **Ai dùng được:** Quản trị viên, Chủ sở hữu.
 
-Sơ đồ phòng ban quyết định ai thấy dữ liệu của ai. Trưởng phòng thấy khách hàng và công việc của nhân viên trong phòng mình và mọi phòng con bên dưới. Vì vậy nên dựng sơ đồ phòng ban trước khi nhân viên bắt đầu nhập khách hàng.
+Sơ đồ phòng ban quyết định ai thấy dữ liệu của ai. Trưởng phòng thấy khách hàng và công việc của nhân viên trong phòng mình và mọi phòng con bên dưới. Mỗi phòng còn ghi được vai trò thường dùng cho nhân viên và trưởng phòng, để điền sẵn khi thêm người. Vì vậy nên dựng sơ đồ phòng ban trước khi nhân viên bắt đầu nhập khách hàng.
 
 **Mở ở:** **Cài đặt** → **Phòng ban**. Trang có tên **Sơ đồ tổ chức**.
 
@@ -72,16 +72,30 @@ Phòng ban con nằm dưới một phòng khác, ví dụ "Nhóm Kinh doanh 1" t
 
 > **Lưu ý:** trưởng phòng của phòng cha thấy được dữ liệu của mọi phòng con. Hãy đặt mỗi nhóm dưới đúng phòng quản lý nó.
 
-## Đổi tên phòng ban
+## Sửa phòng ban
 
 **Ai làm:** Quản trị viên, Chủ sở hữu
 
-1. Trên thẻ phòng ban, bấm biểu tượng bút chì (**Đổi tên phòng ban**).
-2. Nhập tên mới, bấm **Lưu**.
+1. Trên thẻ phòng ban, bấm biểu tượng bút chì.
+2. Nhập tên mới, hoặc đổi [vai trò gợi ý](#vai-trò-gợi-ý-của-phòng), rồi bấm **Lưu**.
 
-![Hộp Đổi tên phòng ban](../images/to-chuc/phong-ban-doi-ten.webp)
+![Hộp Sửa phòng ban](../images/to-chuc/phong-ban-doi-ten.webp)
 
-**Bạn sẽ thấy:** thông báo "Đã đổi tên phòng ban.". Người, quyền và dữ liệu của phòng giữ nguyên.
+**Bạn sẽ thấy:** thông báo "Đã lưu phòng ban.". Người, quyền và dữ liệu của phòng giữ nguyên.
+
+## Vai trò gợi ý của phòng
+
+**Ai làm:** Quản trị viên, Chủ sở hữu
+
+Mỗi phòng ghi được hai vai trò thường dùng: **Vai trò của nhân viên** và **Vai trò của trưởng phòng**. Ví dụ phòng HR ghi "Nhân viên HR" và "Trưởng phòng HR". Từ đó, mỗi lần thêm, chuyển hay bổ nhiệm người ở phòng này, ô **Vai trò** được điền sẵn, bạn chỉ xem lại rồi lưu.
+
+1. Trên thẻ phòng ban, bấm biểu tượng bút chì. Khi tạo phòng mới, hai ô này nằm ngay trong hộp tạo phòng.
+2. Chọn vai trò ở từng ô. Chỉ chọn được vai trò công ty tự tạo.
+3. Bấm **Lưu**.
+
+Để trống thì phòng dùng gợi ý của phòng cha gần nhất; ô ghi rõ đang theo phòng nào.
+
+> **Lưu ý:** đây chỉ là gợi ý để điền sẵn. Ghi hay đổi ở đây không cấp quyền cho ai và không đổi vai trò của người đang ở trong phòng.
 
 ## Đưa nhân viên vào phòng ban
 
@@ -92,16 +106,19 @@ Người được đưa vào phòng phải là thành viên của công ty trên
 1. Trên thẻ phòng ban, bấm **Quản lý**. Hộp **Quản lý nhân sự** mở ra.
 2. Bấm ô **Chọn nhân viên để gán**, gõ tên để tìm, rồi chọn người cần đưa vào. Mỗi người có ghi **Đang ở:** tên phòng hiện tại, hoặc **Chưa phân phòng**.
 3. Nhập **Chức danh / Vị trí**, ví dụ "Nhân viên kinh doanh". Có thể để trống.
-4. Chọn **Vai trò phòng**: **Nhân viên** hoặc **Trưởng phòng**.
-5. Bấm **Gán nhân viên**.
+4. Chọn **Vị trí trong phòng**: **Nhân viên** hoặc **Trưởng phòng**.
+5. Xem ô **Vai trò**, đổi nếu cần. Ô này điền sẵn theo [vai trò gợi ý của phòng](#vai-trò-gợi-ý-của-phòng); phòng không có gợi ý thì điền vai trò người đó đang giữ. Người **Chưa gán vai trò** thì bạn phải chọn một vai trò mới gán được.
+6. Bấm **Gán nhân viên**.
 
 ![Chọn nhân viên để gán vào phòng](../images/to-chuc/phong-ban-chon-nhan-vien.webp)
 
-![Điền chức danh và vai trò phòng trước khi gán](../images/to-chuc/phong-ban-gan-nhan-vien.webp)
+![Điền chức danh và vị trí trong phòng trước khi gán](../images/to-chuc/phong-ban-gan-nhan-vien.webp)
 
 **Bạn sẽ thấy:** thông báo "Gán nhân sự thành công!". Người đó hiện trong **Danh sách thành viên hiện tại**. Chức danh hiện ở cột **Chức danh** của trang **Cài đặt** → **Nhân viên**.
 
 ![Danh sách thành viên của một nhóm](../images/to-chuc/phong-ban-thanh-vien.webp)
+
+Vai trò mới thiếu quyền so với vai trò cũ thì dưới ô **Vai trò** có danh sách các quyền người đó **sẽ mất**. Đó là lời nhắc, bạn vẫn lưu được. Chủ sở hữu và Quản trị viên luôn giữ nguyên vai trò của mình.
 
 > **Mẹo:** phòng đông người thì gõ tên vào ô tìm kiếm của **Danh sách thành viên hiện tại**. Gõ không dấu cũng được, ví dụ "binh" ra Võ Thị Bình.
 
@@ -113,19 +130,24 @@ Người được đưa vào phòng phải là thành viên của công ty trên
 
 1. Mở **Quản lý** của phòng ban.
 2. Ở dòng của người cần bổ nhiệm, bấm **Bổ nhiệm quản lý**.
-3. Nhập **Lý do**, ví dụ "Lên trưởng nhóm từ tháng 12", rồi bấm **Bổ nhiệm**. Lý do được ghi vào [Nhật ký kiểm toán](nhat-ky-kiem-toan.md).
+3. Xem ô **Vai trò**, đổi nếu cần, ví dụ chọn "Trưởng phòng HR". Ô này điền sẵn vai trò gợi ý cho trưởng phòng của phòng đó; không có gợi ý thì điền vai trò người đó đang giữ.
+4. Nhập **Lý do**, ví dụ "Lên trưởng nhóm từ tháng 12", rồi bấm **Bổ nhiệm**. Lý do được ghi vào [Nhật ký kiểm toán](nhat-ky-kiem-toan.md).
 
 ![Bổ nhiệm trưởng phòng](../images/to-chuc/phong-ban-bo-nhiem.webp)
 
 **Bạn sẽ thấy:** thông báo "Cập nhật chức vụ thành công!". Cạnh tên người đó có nhãn **Trưởng phòng**, thẻ phòng ban hiện tên người đó.
 
-Muốn bỏ chức trưởng phòng, bấm **Hạ cấp nhân sự** ở cùng dòng, nhập **Lý do** rồi bấm **Hạ cấp**.
+Trong hộp bổ nhiệm, phần mềm liệt kê giúp bạn hai thứ nếu có: quyền người đó sẽ mất so với vai trò cũ, và quyền mà nhân viên phòng này đang có nhưng vai trò của trưởng phòng lại không có. Muốn trưởng phòng có đủ, tạo vai trò trưởng phòng [kế thừa vai trò của nhân viên](vai-tro.md#trưởng-phòng-làm-được-gì).
 
-Gán một người với vai trò **Trưởng phòng** (ở mục [Đưa nhân viên vào phòng ban](#đưa-nhân-viên-vào-phòng-ban)) cũng hỏi lý do bổ nhiệm. Nếu người đó đang ở phòng khác, lý do nhập ở hộp **Chuyển sang phòng ban khác** được dùng luôn, không hỏi lại.
+Chức trưởng phòng và vai trò được lưu cùng lúc. Bạn không được giao vai trò đó (ví dụ rộng hơn quyền của chính bạn) thì phần mềm báo lý do và không đổi gì cả.
 
-Quyền của trưởng phòng có hiệu lực ngay: người vừa được bổ nhiệm mở lại danh sách khách là thấy khách của phòng, không cần đăng nhập lại. Hạ cấp thì mất quyền ngay.
+Muốn bỏ chức trưởng phòng, bấm **Hạ cấp nhân sự** ở cùng dòng, xem ô **Vai trò** (điền sẵn vai trò gợi ý cho nhân viên), nhập **Lý do** rồi bấm **Hạ cấp**.
 
-> **Lưu ý:** một phòng có thể có nhiều trưởng phòng. Thẻ phòng ban chỉ hiện một tên, nhưng ai có nhãn **Trưởng phòng** trong danh sách đều có quyền của trưởng phòng.
+Gán một người với vị trí **Trưởng phòng** (ở mục [Đưa nhân viên vào phòng ban](#đưa-nhân-viên-vào-phòng-ban)) cũng hỏi lý do bổ nhiệm. Nếu người đó đang ở phòng khác, lý do nhập ở hộp **Chuyển sang phòng ban khác** được dùng luôn, không hỏi lại.
+
+Việc bổ nhiệm có hiệu lực sau vài giây: người vừa được bổ nhiệm mở lại danh sách khách là thấy khách của phòng, không cần đăng nhập lại. Hạ cấp thì không còn thấy khách của người khác. Làm trưởng phòng chỉ mở rộng dữ liệu được thấy và sửa; làm được việc gì là do vai trò.
+
+> **Lưu ý:** một phòng có thể có nhiều trưởng phòng. Thẻ phòng ban chỉ hiện một tên, nhưng ai có nhãn **Trưởng phòng** trong danh sách đều thấy dữ liệu của cả phòng.
 
 ## Chuyển nhân viên sang phòng khác
 
@@ -135,14 +157,15 @@ Quyền của trưởng phòng có hiệu lực ngay: người vừa được b�
 2. Ở dòng của người đó, ô **Chuyển:**, chọn phòng mới.
 3. Hộp **Chuyển sang phòng ban khác** mở ra, cho biết việc chuyển ảnh hưởng thế nào tới quyền của người đó (bảng dưới).
 4. Nếu người đó có quyền được cấp riêng, chọn **Giữ lại** hoặc **Thu hồi quyền** cho từng quyền.
-5. Nhập **Lý do chuyển phòng ban** (bắt buộc).
-6. Bấm **Xác nhận chuyển**.
+5. Xem ô **Vai trò** ở phòng mới, đổi nếu cần. Ô này điền sẵn vai trò gợi ý cho nhân viên của phòng mới.
+6. Nhập **Lý do chuyển phòng ban** (bắt buộc).
+7. Bấm **Xác nhận chuyển**. Phòng và vai trò được đổi cùng lúc.
 
 ![Xem lại ảnh hưởng trước khi chuyển phòng](../images/to-chuc/phong-ban-chuyen.webp)
 
 | Dòng trong hộp | Nghĩa |
 |---|---|
-| "Người này sẽ mất N quyền có được nhờ vị trí ở phòng cũ (ví dụ quyền trưởng phòng)." | Người đó đang là trưởng phòng ở phòng cũ; chuyển đi thì hết quyền trưởng phòng ở đó |
+| "Người này sẽ mất N quyền có được nhờ vị trí ở phòng cũ (ví dụ quyền trưởng phòng)." | Người đó đang là trưởng phòng ở phòng cũ; chuyển đi thì không còn thấy dữ liệu của cả phòng đó |
 | "Ở phòng mới, người này nhận vai trò: …" | Quyền người đó có ở phòng mới |
 | "Có N quyền được cấp riêng cho người này: chọn giữ lại hay thu hồi bên dưới." | Người đó có quyền được [cấp riêng theo phòng ban](phan-quyen-phong-ban.md). Mỗi quyền một dòng, mặc định **Giữ lại** |
 | "Không ảnh hưởng tới quyền của người này." | Chuyển phòng không làm đổi quyền gì |

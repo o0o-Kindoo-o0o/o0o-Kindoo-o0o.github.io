@@ -35,6 +35,8 @@ Các ô phía trên danh sách lọc theo:
 
 Muốn bỏ lọc ở một ô, chọn **Tất cả** trong ô đó.
 
+Danh sách dài thì cuối trang có nút **Tải thêm**; bấm để xem tiếp. Tab **Việc tôi giao** và **Việc của nhóm** cũng vậy.
+
 ## Tạo việc cho mình
 
 1. Bấm **Tạo công việc**.

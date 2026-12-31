@@ -6,7 +6,7 @@ sidebar_position: 5
 
 **Ai dùng được:** trưởng phòng (người đang quản lý một phòng ban); người được uỷ quyền.
 
-Khi trưởng phòng nghỉ phép hay đi công tác, họ giao tạm việc quản lý phòng mình cho một đồng nghiệp. Trong thời hạn uỷ quyền, người được uỷ thấy và làm được những việc trưởng phòng làm trên phòng đó. Hết hạn thì quyền tự mất, không cần ai thu hồi.
+Khi trưởng phòng nghỉ phép hay đi công tác, họ giao tạm việc quản lý phòng mình cho một đồng nghiệp. Trong thời hạn uỷ quyền, người được uỷ thấy và làm được những việc mà vai trò của trưởng phòng cho phép, trên phòng đó. Hết hạn thì quyền tự mất, không cần ai thu hồi.
 
 **Mở ở:** bấm biểu tượng tài khoản ở góc trên bên phải → **Tài khoản**, chọn tab **Uỷ quyền**.
 
