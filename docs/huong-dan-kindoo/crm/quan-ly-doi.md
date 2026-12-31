@@ -12,7 +12,7 @@ Ví dụ với sơ đồ ở [Phòng ban](../to-chuc/phong-ban.md): Phạm Minh 
 
 ## Trưởng phòng và trưởng đội
 
-Trưởng đội là người quản trị viên chọn đứng đầu một nhóm nhận Lead (ở **CRM** → **Cài đặt** → **Nhóm nhận Lead**). Trưởng đội điều phối việc nhận Lead của đội, nhưng không có quyền của trưởng phòng:
+Trưởng đội là người quản trị viên chọn đứng đầu một nhóm nhận Lead (ở **CRM** → **Cài đặt** → **Nhóm nhận Lead**). Trưởng đội điều phối việc nhận Lead của đội, nhưng không thay được trưởng phòng:
 
 | Việc | Trưởng phòng | Trưởng đội |
 |---|---|---|
@@ -22,7 +22,7 @@ Trưởng đội là người quản trị viên chọn đứng đầu một nh�
 | Khôi phục Lead đã loại, phục hồi cơ hội đã thua, lùi bước, sửa nguồn khách | Có | Không |
 | Chuyển bước, đánh dấu thắng, thua thay nhân viên | Có | Không |
 
-Quản trị viên có mọi quyền của trưởng phòng trên toàn công ty.
+Quản trị viên làm được mọi việc trong bảng trên toàn công ty.
 
 ## Xem Lead của đội
 

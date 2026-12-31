@@ -170,7 +170,7 @@ Trên danh sách:
 - Bấm **Sửa** để đổi tên hoặc đổi **Trưởng đội**.
 - Bấm **Thành viên** để mở bảng cấu hình thành viên, thứ tự, trọng số, giới hạn và điều kiện **Chỉ nhận** của từng người (giống bảng ở [Đội bán hàng](doi-ban-hang.md#thành-viên-đội)).
 
-> **Lưu ý:** **Trưởng đội** thấy Lead của thành viên đội, Lead đang chia vào đội, giao lại Lead cho thành viên đội và đặt chỉ tiêu tháng cho đội; nhưng không có quyền của trưởng phòng (lùi stage, khôi phục Lead đã loại, sửa nguồn, giao hàng loạt hay chuyển người phụ trách khách).
+> **Lưu ý:** **Trưởng đội** thấy Lead của thành viên đội, Lead đang chia vào đội, giao lại Lead cho thành viên đội và đặt chỉ tiêu tháng cho đội; nhưng không làm được những việc cần quyền riêng trong vai trò (lùi stage, khôi phục Lead đã loại, sửa nguồn, giao hàng loạt hay chuyển người phụ trách khách).
 
 ## Quy tắc chia Lead
 

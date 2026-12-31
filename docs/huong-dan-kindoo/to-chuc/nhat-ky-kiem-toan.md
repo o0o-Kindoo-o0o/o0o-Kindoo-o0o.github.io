@@ -33,7 +33,7 @@ Các hành động về phòng ban và phân quyền:
 | **Cấp phân quyền** | Quản trị viên [cấp quyền theo phòng ban](phan-quyen-phong-ban.md), hoặc trưởng phòng [uỷ quyền](uy-quyen.md) |
 | **Thu hồi phân quyền** | Quyền bị thu hồi, uỷ quyền bị thu hồi hoặc được trả lại |
 | **Tạo vai trò có quyền rủi ro cao hoặc Toàn công ty**, **Mở quyền rủi ro cao hoặc Toàn công ty cho vai trò**, **Đặt vai trò cha có quyền rủi ro cao** | Có người mở quyền rộng cho một [vai trò](vai-tro.md#quyền-rủi-ro-cao); cột **Lý do** ghi lý do họ nhập |
-| **Đổi phạm vi của vai trò** | Ô **Thấy dữ liệu của** của một vai trò được đổi |
+| **Đổi phạm vi của vai trò** | Mục [Nâng cao: thấy dữ liệu của ai](vai-tro.md#thấy-dữ-liệu-của-ai) của một vai trò được đổi |
 | **Sửa phân quyền**, **Di chuyển phòng ban**, **Chuyển bản ghi giữa phòng**, **Đồng bộ vai trò workspace** | Các thay đổi khác về cơ cấu và phân quyền |
 
 Ví dụ: Phạm Minh Tuấn uỷ quyền Nhóm Kinh doanh 1 cho Nguyễn Văn An, rồi An trả lại. Nhật ký có hai dòng: "Phạm Minh Tuấn · **Cấp phân quyền** · Nguyễn Văn An, Nhóm Kinh doanh 1, Trưởng phòng · Phòng ban được chọn và các phòng con", lý do Tuấn đã nhập; và "Nguyễn Văn An · **Thu hồi phân quyền**", lý do "Người được uỷ trả lại".

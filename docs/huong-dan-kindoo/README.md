@@ -66,16 +66,18 @@ Làm theo thứ tự, vì bước sau cần dữ liệu của bước trước:
 |---|---|
 | Phòng ban | Một đơn vị trong sơ đồ tổ chức. Phòng ban có thể có phòng ban con, ví dụ Phòng Kinh doanh có Nhóm 1 và Nhóm 2. |
 | Phòng gốc | Phòng ban ở cấp cao nhất, không thuộc phòng nào khác. |
-| Trưởng phòng | Người được bổ nhiệm quản lý một phòng ban ở trang **Phòng ban**. Đây là cách duy nhất để làm trưởng phòng; danh sách vai trò khi mời hay sửa người dùng không có Trưởng phòng. Một phòng có thể có nhiều trưởng phòng. |
+| Trưởng phòng | Người được bổ nhiệm quản lý một phòng ban ở trang **Phòng ban**. Trưởng phòng thấy và sửa được dữ liệu của phòng mình và các phòng con; làm được việc gì thì theo vai trò của họ. Một phòng có thể có nhiều trưởng phòng. |
 | Phòng chính | Phòng ban mà một người thuộc về. Phạm vi **Phòng mình** và **Phòng mình và phòng con** tính từ phòng chính. |
 | Chủ sở hữu | Người đứng tên công ty trên KinDoo, có mọi quyền của Quản trị viên. |
 | Quản trị viên | Người quản lý cài đặt của công ty trên KinDoo: phòng ban, người dùng, phân quyền. |
 | Phạm vi dữ liệu | Dữ liệu của ai mà một người được làm việc: của mình, của một phòng, của phòng và các phòng con, hoặc của cả công ty. |
 | Vai trò | Bộ quyền giao cho một người: trong từng module bật những quyền nào, và thấy dữ liệu của ai. Mỗi người có một vai trò trong công ty. |
+| Chưa gán vai trò | Người đã vào công ty nhưng chưa được giao vai trò nào: đăng nhập được, chưa làm được gì. |
 | Kế thừa | Vai trò con có mọi quyền của vai trò cha và đổi theo khi vai trò cha đổi. Vai trò con chỉ bật thêm quyền, không tắt bớt được. |
 | Vai trò cha | Vai trò mà một vai trò khác lấy thêm toàn bộ quyền. Vai trò con chỉ thêm được quyền, không bớt được quyền của cha. |
 | Quyền đặc biệt | Quyền có ảnh hưởng lớn, ví dụ đánh dấu cơ hội thắng/thua. Mặc định tắt; quyền rủi ro cao phải ghi lý do khi bật. |
-| Thấy dữ liệu của | Ô chọn phạm vi của một vai trò trong một module: **Của mình**, **Phòng mình**, **Phòng mình và phòng con**, **Toàn công ty**. Dùng chung cho xem và sửa. "Của mình" là chữ khi cấu hình cho người khác; tab lọc cá nhân trong danh sách ghi "Của tôi". |
+| Vai trò gợi ý | Vai trò ghi sẵn ở một phòng ban cho nhân viên và cho trưởng phòng, để điền sẵn khi thêm người. Không tự cấp quyền cho ai. |
+| Thấy dữ liệu của | Phạm vi dữ liệu của một vai trò, ở mục **Nâng cao: thấy dữ liệu của ai**: **Của mình**, **Phòng mình**, **Toàn công ty**. Dùng chung cho xem và sửa. "Của mình" là chữ khi cấu hình cho người khác; tab lọc cá nhân trong danh sách ghi "Của tôi". |
 | Ngoại lệ | Quyền cấp riêng cho một người trên một phòng ban, ở **Cài đặt** → **Vai trò** → **Ngoại lệ theo phòng ban**. |
 | Trường hợp riêng | Ba cách một người được làm thêm ngoài vai trò của mình: là trưởng phòng, có ngoại lệ, hoặc được uỷ quyền. |
 | Uỷ quyền | Trưởng phòng giao tạm việc quản lý phòng mình cho người khác, tối đa 30 ngày. |
