@@ -67,7 +67,7 @@ Lead do trưởng phòng giao tay không tự chuyển người khi quá hạn; 
 
 ## Thông báo của CRM
 
-Chuông thông báo báo các việc sau. Các thông báo này luôn bật, không tắt được.
+Chuông thông báo báo các việc sau. Bạn luôn nhận đủ các thông báo này, không cần bật gì.
 
 | Thông báo | Ai nhận |
 |---|---|

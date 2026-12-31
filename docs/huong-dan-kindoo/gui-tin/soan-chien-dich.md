@@ -47,6 +47,8 @@ Góc phải ô nội dung ghi số ký tự và số tin. Tin dài, hoặc có d
 
 ![Điền biến của mẫu ZNS](../images/gui-tin/dien-bien.webp)
 
+Khung **Xem trước thực tế** cho thấy mẫu trên điện thoại, kèm các giá trị vừa điền.
+
 ## Chọn lúc gửi
 
 | Chọn | Tin đi lúc nào |
@@ -90,6 +92,7 @@ Khách không dùng Zalo thì ZNS không tới. Đánh dấu **Định tuyến g
 | "Không có người nhận nào để gửi…" | Bộ lọc nhà mạng đã loại hết người nhận: chọn thêm nhà mạng |
 | "Vui lòng nhập nội dung tin nhắn SMS." | Gõ nội dung hoặc chọn mẫu |
 | "Vui lòng chọn mẫu tin nhắn ZNS." | Chọn một mẫu đã duyệt |
+| "Không tải được bản xem trước từ Zalo…" | Chọn lại mẫu. Vẫn báo thì mẫu có thể đã bị gỡ ở Zalo: kiểm tra trên trang quản lý mẫu của Zalo |
 | "Vui lòng mapping đầy đủ các biến của template" | Điền mọi biến ở **Ánh xạ tham số mẫu tin** |
 | "Số dư không đủ" | Nạp thêm tiền ở nhà cung cấp hoặc bớt người nhận. Nút **Xác nhận & Gửi** không bấm được khi thiếu tiền |
 

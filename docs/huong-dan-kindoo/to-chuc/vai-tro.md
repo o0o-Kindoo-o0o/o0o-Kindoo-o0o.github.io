@@ -77,7 +77,7 @@ Muốn **nhiều quyền hơn** một vai trò đã có, chọn vai trò đó r�
 
 **Bạn sẽ thấy:** thông báo "Đã lưu quyền của vai trò." Người đang giữ vai trò nhận quyền mới sau vài giây, không cần đăng nhập lại. Quyền bị tắt thì nút tương ứng biến mất trên màn hình của họ. Module không bật quyền nào thì không hiện trong menu của họ.
 
-Rời trang khi chưa lưu, phần mềm hỏi **Bỏ các thay đổi phân quyền?**.
+Để về danh sách, bấm **Vai trò** trên dòng đường dẫn ở đầu trang hoặc mũi tên cạnh tên vai trò. Rời trang khi chưa lưu, phần mềm hỏi **Bỏ các thay đổi phân quyền?**.
 
 Các dấu cạnh công tắc:
 
