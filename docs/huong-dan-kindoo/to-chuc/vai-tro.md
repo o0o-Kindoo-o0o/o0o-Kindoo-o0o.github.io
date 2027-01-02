@@ -6,9 +6,19 @@ sidebar_position: 3
 
 **Ai dùng được:** Quản trị viên, Chủ sở hữu.
 
-Vai trò trả lời hai câu hỏi: người giữ vai trò **được làm gì** (các công tắc quyền) và **làm trên dữ liệu của ai** (mục **Nâng cao: thấy dữ liệu của ai**). Mỗi người giữ đúng một vai trò trong công ty.
+Một người thấy gì và làm được gì là do ba chỗ, mỗi chỗ trả lời đúng một câu hỏi:
 
-**Mở ở:** **Cài đặt** → **Vai trò**. Trang có tên **Vai trò & Quyền hạn**, gồm hai tab: **Danh sách vai trò** và [**Ngoại lệ theo phòng ban**](phan-quyen-phong-ban.md).
+| Câu hỏi | Đặt ở đâu | Ví dụ |
+|---|---|---|
+| Được **làm gì**? | Các công tắc quyền của vai trò | Xem khách, sửa khách, xoá khách |
+| Làm trên dữ liệu **của ai**? | Ô [Thấy dữ liệu của](#thấy-dữ-liệu-của-ai) của vai trò, riêng từng module | Của mình, Phòng mình, Phòng mình và phòng con, Toàn công ty |
+| "Phòng mình" là **phòng nào**? | Trang [Phòng ban](phong-ban.md) | Phòng Kinh doanh |
+
+Ví dụ vai trò "Trưởng phòng sales" đặt **Phòng mình** ở Khách hàng và **Của mình** ở Nhân sự: người giữ vai trò này thấy khách của cả phòng, nhưng chỉ thấy hồ sơ của chính mình.
+
+Mỗi người giữ đúng một vai trò trong công ty. Thấy ai đó xem được nhiều hay ít hơn mong đợi thì kiểm tra vai trò trước, rồi tới phòng của họ.
+
+**Mở ở:** **Cài đặt** → **Vai trò**. Trang có tên **Vai trò & Quyền hạn**.
 
 ![Danh sách vai trò](../images/to-chuc/vai-tro-danh-sach.webp)
 
@@ -27,15 +37,16 @@ Người chưa được giao vai trò nào ghi **Chưa gán vai trò**: đăng n
 
 ## Trưởng phòng làm được gì
 
-Trưởng phòng làm được đúng những việc mà **vai trò của họ** cho phép, như mọi người khác. Làm trưởng phòng chỉ mở rộng **dữ liệu**: ngoài phần của mình, họ thấy và sửa được dữ liệu của phòng mình và mọi phòng con. Quyền nào vai trò không có thì làm trưởng phòng cũng không có.
+Trưởng phòng làm được đúng những việc, và thấy đúng những dữ liệu, mà **vai trò của họ** cho phép, như mọi người khác. Bổ nhiệm trưởng phòng chỉ ghi chức danh, không mở thêm gì.
 
-Vì vậy, phòng nào cần trưởng phòng làm nhiều việc hơn nhân viên thì tạo cho trưởng phòng một vai trò riêng. Ví dụ với phòng HR:
+Vì vậy, muốn trưởng phòng thấy dữ liệu của cả phòng, hoặc làm nhiều việc hơn nhân viên, thì tạo cho trưởng phòng một vai trò riêng. Ví dụ với phòng HR:
 
 1. Tạo vai trò "Trưởng phòng HR", **Kế thừa từ** chọn "Nhân viên HR".
 2. Bật thêm những quyền chỉ trưởng phòng HR mới có.
-3. Ở phòng HR, chọn vai trò đó làm [vai trò gợi ý của trưởng phòng](phong-ban.md#vai-trò-gợi-ý-của-phòng), hoặc chọn khi [bổ nhiệm](phong-ban.md#bổ-nhiệm-và-hạ-cấp-trưởng-phòng).
+3. Ở từng module, đặt [Thấy dữ liệu của](#thấy-dữ-liệu-của-ai) là **Phòng mình và phòng con** nếu trưởng phòng cần thấy cả phòng; module nào chỉ nên thấy của mình thì để **Của mình**.
+4. Ở phòng HR, chọn vai trò đó làm [vai trò gợi ý của trưởng phòng](phong-ban.md#vai-trò-gợi-ý-của-phòng), hoặc chọn khi [bổ nhiệm](phong-ban.md#bổ-nhiệm-và-hạ-cấp-trưởng-phòng).
 
-> **Lưu ý:** công ty đã dùng KinDoo từ trước có sẵn vai trò **Trưởng phòng**, kế thừa **Nhân viên**. Các trưởng phòng đang làm việc đã được chuyển sang vai trò này và giữ những quyền họ đang có.
+> **Lưu ý:** công ty đã dùng KinDoo từ trước có sẵn vai trò **Trưởng phòng**, kế thừa **Nhân viên**. Các trưởng phòng đang làm việc đã được chuyển sang vai trò này. Hãy xem vai trò này đặt **Thấy dữ liệu của** đúng chưa: để **Của mình** thì trưởng phòng chỉ thấy phần của mình.
 
 ## Đọc danh sách vai trò
 
@@ -85,33 +96,28 @@ Các dấu cạnh công tắc:
 |---|---|
 | **Đặc biệt** | Quyền ảnh hưởng lớn, mặc định tắt trong nhiều vai trò, ví dụ đánh dấu thắng, thua, chuyển người phụ trách |
 | **từ …** | Quyền nhận từ vai trò cha, không tắt được ở đây |
-| **Theo phòng ban** | Quyền này cũng có hiệu lực khi giao vai trò cho một người theo phòng ban ở tab [Ngoại lệ theo phòng ban](phan-quyen-phong-ban.md). Quyền không có dấu chỉ có hiệu lực qua vai trò trong công ty hoặc ngoại lệ cho cả công ty |
 | Ổ khoá | Rộng hơn quyền của chính bạn, nên bạn không bật được |
 
 ## Thấy dữ liệu của ai
 
 **Ai làm:** Quản trị viên, Chủ sở hữu
 
-Vai trò mới chỉ thấy dữ liệu **Của mình**. Hầu hết vai trò để vậy là đủ, vì trưởng phòng đã thấy thêm dữ liệu của phòng nhờ được bổ nhiệm. Muốn đổi:
+Vai trò mới chỉ thấy dữ liệu **Của mình**. Muốn đổi:
 
-1. Kéo xuống cuối trang của vai trò. Mục **Nâng cao: thấy dữ liệu của ai** ghi sẵn giá trị đang dùng. Bấm để mở.
-2. Ở **Áp dụng cho cả vai trò**, chọn một giá trị (bảng dưới). Lựa chọn này áp cho mọi module vai trò đang dùng.
-3. Chỉ một module cần khác thì mở **Đặt riêng theo module** và chọn cho module đó.
-4. Bấm **Lưu**.
+1. Mở vai trò, chọn một giá trị (bảng dưới) ở **Thấy dữ liệu của, cho mọi module**. Lựa chọn này áp cho mọi module vai trò đang dùng.
+2. Chỉ một module cần khác thì bấm mở module đó và chọn ở ô **Thấy dữ liệu của**, dưới các công tắc.
+3. Bấm **Lưu**.
 
 | Lựa chọn | Nghĩa |
 |---|---|
 | **Của mình** | Chỉ những gì người đó phụ trách |
 | **Phòng mình** | Của mọi người trong phòng của người đó, không gồm phòng con |
+| **Phòng mình và phòng con** | Của mọi người trong phòng của người đó và các phòng bên dưới. Hợp với vai trò của trưởng phòng |
 | **Toàn công ty** | Của tất cả mọi người |
 
 ![Đổi phạm vi dữ liệu của vai trò](../images/to-chuc/vai-tro-pham-vi.webp)
 
-Phạm vi áp cho cả xem lẫn sửa, và đi theo phòng của người đó: chuyển người sang phòng khác thì phạm vi đổi theo. Module không lọc theo người, ví dụ **Sản phẩm**, không có ở **Đặt riêng theo module**. Khi các module đặt khác nhau, đầu mục ghi **Khác nhau theo module**.
-
-> **Lưu ý:** riêng module **Khách hàng**, chọn **Toàn công ty** chưa đủ để thấy mọi khách. Phải bật thêm **Hồ sơ khách – Quản lý mọi khách**; không bật thì người đó chỉ thấy khách mình phụ trách.
-
-Vai trò cũ có thể đang ghi **Phòng mình và phòng con**. Giá trị này vẫn có hiệu lực tới khi bạn đổi, nhưng không còn chọn mới được: muốn một người thấy cả phòng con, hãy bổ nhiệm họ làm trưởng phòng.
+Phạm vi áp cho cả xem lẫn sửa, và đi theo phòng của người đó: chuyển người sang phòng khác thì phạm vi đổi theo. Người [phụ trách thêm phòng khác](phong-ban.md#cho-một-người-phụ-trách-thêm-phòng-khác) thì "phòng mình" gồm cả các phòng đó. Dòng tên của mỗi module ghi sẵn phạm vi đang dùng. Khi các module đặt khác nhau, ô chung ghi **Khác nhau theo module**. Module không chia dữ liệu theo người, ví dụ **Sản phẩm**, không có ô này: ai giữ vai trò thấy dữ liệu của cả công ty.
 
 ## Quyền rủi ro cao
 
@@ -169,11 +175,11 @@ Bấm biểu tượng thùng rác ở dòng của vai trò, rồi bấm **Xác n
 | "Không xoá được: còn người đang giữ vai trò này. Đổi vai trò của họ trước." | Bấm **Bỏ khỏi vai trò** cho từng người, hoặc chuyển họ sang vai trò khác |
 | "Không xoá được: vai trò này còn vai trò con …" | Mở vai trò con, đặt **Vai trò cha** về **Không có** |
 | "Không xoá được: đang là vai trò gợi ý của … Đổi vai trò gợi ý của các phòng đó trước." | Mở [Sửa phòng ban](phong-ban.md#vai-trò-gợi-ý-của-phòng) của phòng đó, chọn vai trò khác hoặc để trống |
-| "Không xoá được: còn phân công theo phòng ban đang dùng vai trò này. Thu hồi phân công trước." | [Thu hồi](phan-quyen-phong-ban.md#thu-hồi-quyền) ở tab **Ngoại lệ theo phòng ban** |
+| "Không xoá được: còn uỷ quyền tạm đang dùng vai trò này. Thu hồi uỷ quyền trước." | [Thu hồi uỷ quyền](uy-quyen.md#kết-thúc-uỷ-quyền) |
 
 ## Xem quyền của một người
 
-Dùng khi ai đó hỏi "sao tôi không làm được việc này?". Một người có thể có quyền từ vai trò, từ việc làm trưởng phòng, từ ngoại lệ hoặc từ uỷ quyền; công cụ này nói rõ từ đâu.
+Dùng khi ai đó hỏi "sao tôi không làm được việc này?". Một người có quyền từ vai trò của mình hoặc từ uỷ quyền tạm; công cụ này nói rõ từ đâu.
 
 1. Ở cuối trang **Vai trò**, bấm **Xem quyền của một người**.
 2. Chọn **Người cần xem**, **Module**, **Việc cần làm**.
@@ -182,7 +188,7 @@ Dùng khi ai đó hỏi "sao tôi không làm được việc này?". Một ngư
 
 ![Vì sao một người không giao được Lead](../images/to-chuc/vai-tro-xem-quyen.webp)
 
-**Bạn sẽ thấy:** **Làm được** hoặc **Không làm được**, kèm một câu lý do, ví dụ "Nhờ bổ nhiệm trưởng phòng Nhóm Kinh doanh 1." hoặc "Vai trò Sales miền Nam chưa có quyền này ở CRM (quyền thuộc nhóm Quản lý)." Gặp câu thứ hai, muốn cho người đó làm thì bật quyền ấy trong vai trò của họ.
+**Bạn sẽ thấy:** **Làm được** hoặc **Không làm được**, kèm một câu lý do, ví dụ "Nhờ vai trò Trưởng phòng: phạm vi xem Phòng mình và phòng con, phạm vi sửa Phòng mình và phòng con." hoặc "Vai trò Sales miền Nam chưa có quyền này ở CRM (quyền thuộc nhóm Quản lý)." Gặp câu thứ hai, muốn cho người đó làm thì bật quyền ấy trong vai trò của họ.
 
 ## Những việc phần mềm không cho làm
 

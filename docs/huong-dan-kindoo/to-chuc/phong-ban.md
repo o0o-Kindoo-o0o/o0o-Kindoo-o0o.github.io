@@ -6,7 +6,7 @@ sidebar_position: 1
 
 **Ai dùng được:** Quản trị viên, Chủ sở hữu.
 
-Sơ đồ phòng ban quyết định ai thấy dữ liệu của ai. Trưởng phòng thấy khách hàng và công việc của nhân viên trong phòng mình và mọi phòng con bên dưới. Mỗi phòng còn ghi được vai trò thường dùng cho nhân viên và trưởng phòng, để điền sẵn khi thêm người. Vì vậy nên dựng sơ đồ phòng ban trước khi nhân viên bắt đầu nhập khách hàng.
+Sơ đồ phòng ban cho phần mềm biết ai thuộc phòng nào, phòng nào nằm dưới phòng nào. Vai trò đặt **Phòng mình** hay **Phòng mình và phòng con** sẽ dựa vào sơ đồ này để biết một người [thấy dữ liệu của ai](vai-tro.md#thấy-dữ-liệu-của-ai). Mỗi phòng còn ghi được vai trò thường dùng cho nhân viên và trưởng phòng, để điền sẵn khi thêm người. Vì vậy nên dựng sơ đồ phòng ban trước khi nhân viên bắt đầu nhập khách hàng.
 
 **Mở ở:** **Cài đặt** → **Phòng ban**. Trang có tên **Sơ đồ tổ chức**.
 
@@ -70,7 +70,7 @@ Phòng ban con nằm dưới một phòng khác, ví dụ "Nhóm Kinh doanh 1" t
 
 **Bạn sẽ thấy:** phòng mới nằm dưới phòng cha, cấp tăng thêm 1. Thẻ phòng cha ghi thêm 1 **nhánh con**.
 
-> **Lưu ý:** trưởng phòng của phòng cha thấy được dữ liệu của mọi phòng con. Hãy đặt mỗi nhóm dưới đúng phòng quản lý nó.
+> **Lưu ý:** người ở phòng cha có vai trò đặt **Phòng mình và phòng con** thấy được dữ liệu của mọi phòng con. Hãy đặt mỗi nhóm dưới đúng phòng quản lý nó.
 
 ## Sửa phòng ban
 
@@ -139,15 +139,38 @@ Vai trò mới thiếu quyền so với vai trò cũ thì dưới ô **Vai trò*
 
 Trong hộp bổ nhiệm, phần mềm liệt kê giúp bạn hai thứ nếu có: quyền người đó sẽ mất so với vai trò cũ, và quyền mà nhân viên phòng này đang có nhưng vai trò của trưởng phòng lại không có. Muốn trưởng phòng có đủ, tạo vai trò trưởng phòng [kế thừa vai trò của nhân viên](vai-tro.md#trưởng-phòng-làm-được-gì).
 
+Nếu vai trò được chọn đang đặt **Của mình** ở module nào, hộp nhắc tên các module đó. Bạn vẫn bổ nhiệm được; muốn trưởng phòng thấy dữ liệu của phòng thì đổi [Thấy dữ liệu của](vai-tro.md#thấy-dữ-liệu-của-ai) ở vai trò ấy.
+
 Chức trưởng phòng và vai trò được lưu cùng lúc. Bạn không được giao vai trò đó (ví dụ rộng hơn quyền của chính bạn) thì phần mềm báo lý do và không đổi gì cả.
 
 Muốn bỏ chức trưởng phòng, bấm **Hạ cấp nhân sự** ở cùng dòng, xem ô **Vai trò** (điền sẵn vai trò gợi ý cho nhân viên), nhập **Lý do** rồi bấm **Hạ cấp**.
 
 Gán một người với vị trí **Trưởng phòng** (ở mục [Đưa nhân viên vào phòng ban](#đưa-nhân-viên-vào-phòng-ban)) cũng hỏi lý do bổ nhiệm. Nếu người đó đang ở phòng khác, lý do nhập ở hộp **Chuyển sang phòng ban khác** được dùng luôn, không hỏi lại.
 
-Việc bổ nhiệm có hiệu lực sau vài giây: người vừa được bổ nhiệm mở lại danh sách khách là thấy khách của phòng, không cần đăng nhập lại. Hạ cấp thì không còn thấy khách của người khác. Làm trưởng phòng chỉ mở rộng dữ liệu được thấy và sửa; làm được việc gì là do vai trò.
+Chức trưởng phòng không tự mở thêm dữ liệu hay quyền: người đó thấy gì, làm được gì là theo vai trò vừa chọn. Đổi vai trò có hiệu lực sau vài giây, không cần đăng nhập lại.
 
-> **Lưu ý:** một phòng có thể có nhiều trưởng phòng. Thẻ phòng ban chỉ hiện một tên, nhưng ai có nhãn **Trưởng phòng** trong danh sách đều thấy dữ liệu của cả phòng.
+> **Lưu ý:** một phòng có thể có nhiều trưởng phòng. Thẻ phòng ban chỉ hiện một tên, nhưng ai có nhãn **Trưởng phòng** trong danh sách đều là trưởng phòng.
+
+## Cho một người phụ trách thêm phòng khác
+
+**Ai làm:** Quản trị viên, Chủ sở hữu
+
+Mỗi người chỉ ở một phòng. Khi trưởng phòng Kinh doanh phải lo cả phòng Marketing, cho người đó phụ trách thêm Marketing, không cần chuyển phòng hay tạo vai trò mới.
+
+1. Mở **Quản lý** của phòng cần người phụ trách, ví dụ Phòng Marketing.
+2. Ở mục **Người phụ trách thêm**, bấm **Thêm người phụ trách**.
+3. Gõ tên để tìm rồi bấm vào người đó.
+4. Nhập **Lý do**, ví dụ "Phụ trách thêm Marketing từ tháng 1", rồi bấm **Thêm người phụ trách**.
+
+![Thêm người phụ trách một phòng](../images/to-chuc/phong-ban-phu-trach-them.webp)
+
+**Bạn sẽ thấy:** thông báo "Đã thêm người phụ trách.", tên người đó hiện ở mục **Người phụ trách thêm**. Sau vài giây, module nào vai trò của họ đặt **Phòng mình** hoặc **Phòng mình và phòng con** thì họ thấy thêm dữ liệu của phòng này.
+
+Người đó vẫn ở phòng cũ, giữ nguyên vai trò, không thành trưởng phòng và không tính vào số người của phòng này. Làm được việc gì vẫn là do vai trò.
+
+Muốn thôi, bấm dấu x cạnh tên, nhập **Lý do**, rồi bấm **Thôi phụ trách**. Chuyển hẳn người đó vào phòng này thì phần phụ trách thêm tự bỏ.
+
+> **Lưu ý:** vai trò đặt **Của mình** thì phụ trách thêm không cho thấy gì thêm. Kiểm tra ô [Thấy dữ liệu của](vai-tro.md#thấy-dữ-liệu-của-ai) của vai trò trước.
 
 ## Chuyển nhân viên sang phòng khác
 
@@ -156,25 +179,20 @@ Việc bổ nhiệm có hiệu lực sau vài giây: người vừa được b�
 1. Mở **Quản lý** của phòng người đó đang ở.
 2. Ở dòng của người đó, ô **Chuyển:**, chọn phòng mới.
 3. Hộp **Chuyển sang phòng ban khác** mở ra, cho biết việc chuyển ảnh hưởng thế nào tới quyền của người đó (bảng dưới).
-4. Nếu người đó có quyền được cấp riêng, chọn **Giữ lại** hoặc **Thu hồi quyền** cho từng quyền.
-5. Xem ô **Vai trò** ở phòng mới, đổi nếu cần. Ô này điền sẵn vai trò gợi ý cho nhân viên của phòng mới.
-6. Nhập **Lý do chuyển phòng ban** (bắt buộc).
-7. Bấm **Xác nhận chuyển**. Phòng và vai trò được đổi cùng lúc.
+4. Xem ô **Vai trò** ở phòng mới, đổi nếu cần. Ô này điền sẵn vai trò gợi ý cho nhân viên của phòng mới.
+5. Nhập **Lý do chuyển phòng ban** (bắt buộc).
+6. Bấm **Xác nhận chuyển**. Phòng và vai trò được đổi cùng lúc.
 
 ![Xem lại ảnh hưởng trước khi chuyển phòng](../images/to-chuc/phong-ban-chuyen.webp)
 
 | Dòng trong hộp | Nghĩa |
 |---|---|
-| "Người này sẽ mất N quyền có được nhờ vị trí ở phòng cũ (ví dụ quyền trưởng phòng)." | Người đó đang là trưởng phòng ở phòng cũ; chuyển đi thì không còn thấy dữ liệu của cả phòng đó |
-| "Ở phòng mới, người này nhận vai trò: …" | Quyền người đó có ở phòng mới |
-| "Có N quyền được cấp riêng cho người này: chọn giữ lại hay thu hồi bên dưới." | Người đó có quyền được [cấp riêng theo phòng ban](phan-quyen-phong-ban.md). Mỗi quyền một dòng, mặc định **Giữ lại** |
+| "Người này thôi làm trưởng phòng ở phòng cũ." | Người đó đang là trưởng phòng ở phòng cũ; chuyển đi thì thôi chức. Muốn giữ hay bớt quyền, xem lại ô **Vai trò** |
 | "Không ảnh hưởng tới quyền của người này." | Chuyển phòng không làm đổi quyền gì |
-
-![Chọn giữ lại hay thu hồi quyền cấp riêng khi chuyển phòng](../images/to-chuc/phong-ban-chuyen-quyen-rieng.webp)
 
 **Bạn sẽ thấy:** thông báo "Đã chuyển thành viên thành công". Người đó rời phòng cũ và hiện trong danh sách thành viên của phòng mới.
 
-> **Lưu ý:** chuyển phòng không chuyển dữ liệu theo người. Khách, Lead và việc người đó đang phụ trách vẫn thuộc phòng cũ: người đó vẫn phụ trách, trưởng phòng cũ vẫn thấy, trưởng phòng mới thì không. Muốn giao khách cho người của phòng mới, dùng [Chuyển người phụ trách](../khach-hang/khach-trung-va-chuyen-phu-trach.md#chuyển-người-phụ-trách).
+> **Lưu ý:** chuyển phòng không chuyển dữ liệu theo người. Khách, Lead và việc người đó đang phụ trách vẫn thuộc phòng cũ: người đó vẫn phụ trách, người xem được cả phòng cũ vẫn thấy, người xem phòng mới thì không. Muốn giao khách cho người của phòng mới, dùng [Chuyển người phụ trách](../khach-hang/khach-trung-va-chuyen-phu-trach.md#chuyển-người-phụ-trách).
 
 ## Xoá nhân viên khỏi phòng ban
 
@@ -200,10 +218,10 @@ Việc bổ nhiệm có hiệu lực sau vài giây: người vừa được b�
 
 **Bạn sẽ thấy:** thông báo "Đã xóa phòng ban thành công!", phòng biến mất khỏi sơ đồ.
 
-> **Lưu ý:** chỉ xoá được phòng ban **không còn phòng con, không còn thành viên và không còn quyền cấp riêng đang hiệu lực** trên phòng đó. Nếu không xoá được, phần mềm nói rõ lý do:
+> **Lưu ý:** chỉ xoá được phòng ban **không còn phòng con, không còn thành viên, không còn người phụ trách thêm và không còn uỷ quyền tạm đang hiệu lực** ở phòng đó. Nếu không xoá được, phần mềm nói rõ lý do:
 
 - "Không xoá được phòng ban còn phòng con hoặc thành viên. Hãy chuyển hoặc xoá họ trước."
-- "Không xoá được phòng ban còn quyền cấp riêng đang hiệu lực. Hãy thu hồi các quyền đó trước.": mở **Cài đặt** → **Vai trò** → **Ngoại lệ theo phòng ban**, [thu hồi](phan-quyen-phong-ban.md#thu-hồi-quyền) các quyền đặt trên phòng đó rồi xoá lại.
+- "Không xoá được phòng ban còn người phụ trách thêm hoặc uỷ quyền tạm. Hãy bỏ hoặc thu hồi trước.": mở **Quản lý** của phòng, bỏ hết [người phụ trách thêm](#cho-một-người-phụ-trách-thêm-phòng-khác); [thu hồi uỷ quyền](uy-quyen.md#kết-thúc-uỷ-quyền) của phòng đó rồi xoá lại.
 - "Không xoá được phòng ban còn dữ liệu thuộc phòng (ví dụ khách hàng). Hãy chuyển dữ liệu sang phòng khác trước."
 
 ## Tìm phòng ban
@@ -217,6 +235,5 @@ Ví dụ: gõ "Hải" ra Nhóm Kinh doanh 2, vì Đỗ Thanh Hải là trưởng
 ## Xem thêm
 
 - [Vai trò và quyền](vai-tro.md): đặt mỗi vai trò làm được gì, trên dữ liệu của ai.
-- [Ngoại lệ theo phòng ban](phan-quyen-phong-ban.md): cho một người quyền trên phòng ban khác phòng của mình.
 - [Uỷ quyền tạm](uy-quyen.md): trưởng phòng giao tạm việc quản lý khi vắng mặt.
 - [Nhật ký kiểm toán](nhat-ky-kiem-toan.md): xem ai đã chuyển người, bổ nhiệm, cấp hay thu hồi quyền.

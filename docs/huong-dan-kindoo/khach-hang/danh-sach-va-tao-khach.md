@@ -19,8 +19,12 @@ Danh sách chỉ có khách bạn được phép xem:
 | Bạn là | Bạn thấy |
 |---|---|
 | Nhân viên | Khách do chính bạn phụ trách, và khách có Lead hoặc Opportunity đang mở do bạn xử lý |
-| Trưởng phòng | Khách của mọi người trong phòng bạn và các phòng con bên dưới, cùng khách **chưa có người phụ trách** do người trong các phòng đó tạo, hoặc đang có Lead chờ chia ở đó |
+| Trưởng phòng, hoặc người có vai trò đặt Khách hàng là **Phòng mình và phòng con** kèm quyền **Xem của cấp dưới** | Khách của mọi người trong phòng bạn, các phòng con bên dưới và phòng bạn phụ trách thêm, cùng khách **chưa có người phụ trách** do người trong các phòng đó tạo, hoặc đang có Lead chờ chia ở đó |
+| Người có vai trò đặt Khách hàng là **Phòng mình**, kèm quyền **Xem của cấp dưới** | Như trên, nhưng không gồm các phòng con |
+| Người có vai trò đặt Khách hàng là **Toàn công ty** | Tất cả khách của công ty, kể cả khách chưa có người phụ trách |
 | Quản trị viên, Chủ sở hữu | Tất cả khách của công ty |
+
+Trưởng phòng thấy như trên khi vai trò của họ đặt như vậy; vai trò để **Của mình** thì trưởng phòng chỉ thấy khách của mình. Xem [Trưởng phòng làm được gì](../to-chuc/vai-tro.md#trưởng-phòng-làm-được-gì).
 
 Ví dụ với sơ đồ phòng ban ở [Phòng ban](../to-chuc/phong-ban.md): Nguyễn Văn An chỉ thấy khách của An. Phạm Minh Tuấn (trưởng Nhóm Kinh doanh 1) thấy khách của An và Võ Thị Bình. Lê Thị Hồng (trưởng Phòng Kinh doanh) thấy khách của cả hai nhóm. Nếu Tuấn giao cho An một Lead của khách do Bình phụ trách, An thấy thêm khách đó cho tới khi Lead hoặc Opportunity đóng.
 
@@ -44,7 +48,7 @@ Các nút trên đầu trang tuỳ theo quyền của bạn:
 - Ô **Ngành**: chỉ khách của một ngành, hoặc **Chưa có ngành** để tìm khách cần bổ sung. Danh sách ngành do quản trị viên đặt, xem [Ngành khách hàng](cai-dat-nganh.md).
 - Ô sắp xếp: **Mới tạo** hoặc **Tương tác gần nhất**.
 - **Chỉ khách đã xác nhận**: chỉ giữ khách đã có giao dịch trong CRM. Chưa có khách nào như vậy thì trang báo "Chưa có khách hàng chính thức".
-- **Chưa có người phụ trách** (chỉ trưởng phòng và quản trị viên có): khách chưa giao cho ai, ví dụ khách nhập từ file mà để trống cột người phụ trách. Trưởng phòng chỉ thấy khách do người trong phòng mình tạo, hoặc khách đang có Lead chờ chia trong phòng mình; quản trị viên thấy tất cả.
+- **Chưa có người phụ trách** (trưởng phòng, quản trị viên và người có vai trò đặt **Toàn công ty**): khách chưa giao cho ai, ví dụ khách nhập từ file mà để trống cột người phụ trách. Trưởng phòng chỉ thấy khách do người trong phòng mình tạo, hoặc khách đang có Lead chờ chia trong phòng mình; hai nhóm còn lại thấy tất cả.
 - **Khách đã ẩn**: chỉ khách đang ẩn mà bạn được xem. Bình thường khách đã ẩn không có trong danh sách và tổng số; gõ tên hoặc số vào ô tìm kiếm thì vẫn ra, kèm nhãn **Đã ẩn**.
 
 Bộ lọc nằm trên đường dẫn của trang: gửi đường dẫn cho đồng nghiệp thì họ thấy đúng bộ lọc đó, trong phạm vi khách họ được xem.

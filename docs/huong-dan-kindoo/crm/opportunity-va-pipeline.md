@@ -12,7 +12,7 @@ Opportunity là cơ hội bán đang theo đuổi. Mỗi Opportunity đi qua cá
 
 ![Pipeline dạng Kanban](../images/crm/pipeline.webp)
 
-Nhân viên thấy Opportunity của mình. Trưởng phòng thấy Opportunity của người trong phòng mình quản lý và các phòng con. Quản trị viên thấy tất cả.
+Nhân viên thấy Opportunity của mình. Trưởng phòng thấy Opportunity của người trong phòng mình và các phòng con, nếu [vai trò](../to-chuc/vai-tro.md#trưởng-phòng-làm-được-gì) đặt như vậy. Quản trị viên thấy tất cả.
 
 ## Xem Pipeline
 
