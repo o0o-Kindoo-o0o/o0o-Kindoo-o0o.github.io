@@ -7,7 +7,7 @@ sidebar_position: 8
 **Ai dùng được:** mọi người có quyền vào CRM đều mở được **Báo cáo CRM**, nhưng số liệu chỉ tính trên những hồ sơ trong phạm vi dữ liệu của bạn:
 
 - Nhân viên kinh doanh chỉ thấy số liệu từ Lead và Opportunity mình phụ trách.
-- Trưởng phòng thấy số liệu của cả phòng ban mình quản lý (và phòng con, nếu có quyền).
+- Trưởng phòng thấy số liệu của phòng mình (và phòng con), nếu [vai trò](../to-chuc/vai-tro.md#trưởng-phòng-làm-được-gì) đặt như vậy.
 - Quản trị viên và chủ sở hữu thấy toàn công ty.
 
 Riêng tab **Won/Lost** và các cột **Opportunity**, **Convert**, **Won**, **Lost** trong **Funnel** chỉ hiện khi bạn có quyền xem Opportunity. Nếu không có quyền xem Opportunity, tab **Funnel** vẫn hiện phần Lead kèm thông báo các số Opportunity được ẩn.

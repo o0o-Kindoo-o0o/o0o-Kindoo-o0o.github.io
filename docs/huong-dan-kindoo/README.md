@@ -53,7 +53,7 @@ Làm theo thứ tự, vì bước sau cần dữ liệu của bước trước:
 
 | Phần | Trang |
 |---|---|
-| Tổ chức | [Phòng ban](to-chuc/phong-ban.md) · [Người dùng](to-chuc/nguoi-dung.md) · [Vai trò và quyền](to-chuc/vai-tro.md) · [Ngoại lệ theo phòng ban](to-chuc/phan-quyen-phong-ban.md) · [Uỷ quyền tạm](to-chuc/uy-quyen.md) · [Nhật ký kiểm toán](to-chuc/nhat-ky-kiem-toan.md) |
+| Tổ chức | [Phòng ban](to-chuc/phong-ban.md) · [Người dùng](to-chuc/nguoi-dung.md) · [Vai trò và quyền](to-chuc/vai-tro.md) · [Uỷ quyền tạm](to-chuc/uy-quyen.md) · [Nhật ký kiểm toán](to-chuc/nhat-ky-kiem-toan.md) |
 | Khách hàng | [Danh sách và tạo khách hàng](khach-hang/danh-sach-va-tao-khach.md) · [Hồ sơ khách hàng](khach-hang/ho-so-khach.md) · [Khách trùng và chuyển người phụ trách](khach-hang/khach-trung-va-chuyen-phu-trach.md) · [Bảo vệ dữ liệu khách hàng](khach-hang/cai-dat-bao-ve-du-lieu.md) · [Ngành khách hàng](khach-hang/cai-dat-nganh.md) |
 | CRM | [Lead](crm/lead.md) · [Việc cần làm và hoạt động](crm/viec-va-hoat-dong.md) · [Opportunity và Pipeline](crm/opportunity-va-pipeline.md) · [Nhận Lead tự động](crm/nhan-lead-tu-dong.md) · [Quản lý đội bán hàng](crm/quan-ly-doi.md) · [Đội bán hàng](crm/doi-ban-hang.md) · [Cài đặt CRM](crm/cai-dat-crm.md) · [Báo cáo](crm/bao-cao.md) |
 | Gửi tin | [Kết nối tài khoản gửi và lấy mẫu tin](gui-tin/cau-hinh-va-mau-tin.md) · [Danh bạ và nhóm nhận tin](gui-tin/danh-ba.md) · [Soạn và gửi chiến dịch](gui-tin/soan-chien-dich.md) · [Theo dõi tin đã gửi](gui-tin/theo-doi.md) |
@@ -66,7 +66,7 @@ Làm theo thứ tự, vì bước sau cần dữ liệu của bước trước:
 |---|---|
 | Phòng ban | Một đơn vị trong sơ đồ tổ chức. Phòng ban có thể có phòng ban con, ví dụ Phòng Kinh doanh có Nhóm 1 và Nhóm 2. |
 | Phòng gốc | Phòng ban ở cấp cao nhất, không thuộc phòng nào khác. |
-| Trưởng phòng | Người được bổ nhiệm quản lý một phòng ban ở trang **Phòng ban**. Trưởng phòng thấy và sửa được dữ liệu của phòng mình và các phòng con; làm được việc gì thì theo vai trò của họ. Một phòng có thể có nhiều trưởng phòng. |
+| Trưởng phòng | Người được bổ nhiệm quản lý một phòng ban ở trang **Phòng ban**. Đây là chức danh: trưởng phòng làm được gì, thấy dữ liệu của ai là theo vai trò của họ. Một phòng có thể có nhiều trưởng phòng. |
 | Phòng chính | Phòng ban mà một người thuộc về. Phạm vi **Phòng mình** và **Phòng mình và phòng con** tính từ phòng chính. |
 | Chủ sở hữu | Người đứng tên công ty trên KinDoo, có mọi quyền của Quản trị viên. |
 | Quản trị viên | Người quản lý cài đặt của công ty trên KinDoo: phòng ban, người dùng, phân quyền. |
@@ -77,10 +77,9 @@ Làm theo thứ tự, vì bước sau cần dữ liệu của bước trước:
 | Vai trò cha | Vai trò mà một vai trò khác lấy thêm toàn bộ quyền. Vai trò con chỉ thêm được quyền, không bớt được quyền của cha. |
 | Quyền đặc biệt | Quyền có ảnh hưởng lớn, ví dụ đánh dấu cơ hội thắng/thua. Mặc định tắt; quyền rủi ro cao phải ghi lý do khi bật. |
 | Vai trò gợi ý | Vai trò ghi sẵn ở một phòng ban cho nhân viên và cho trưởng phòng, để điền sẵn khi thêm người. Không tự cấp quyền cho ai. |
-| Thấy dữ liệu của | Phạm vi dữ liệu của một vai trò, ở mục **Nâng cao: thấy dữ liệu của ai**: **Của mình**, **Phòng mình**, **Toàn công ty**. Dùng chung cho xem và sửa. "Của mình" là chữ khi cấu hình cho người khác; tab lọc cá nhân trong danh sách ghi "Của tôi". |
-| Ngoại lệ | Quyền cấp riêng cho một người trên một phòng ban, ở **Cài đặt** → **Vai trò** → **Ngoại lệ theo phòng ban**. |
-| Trường hợp riêng | Ba cách một người được làm thêm ngoài vai trò của mình: là trưởng phòng, có ngoại lệ, hoặc được uỷ quyền. |
-| Uỷ quyền | Trưởng phòng giao tạm việc quản lý phòng mình cho người khác, tối đa 30 ngày. |
+| Thấy dữ liệu của | Phạm vi dữ liệu của một vai trò, đặt trong từng module ở trang của vai trò: **Của mình**, **Phòng mình**, **Phòng mình và phòng con**, **Toàn công ty**. Dùng chung cho xem và sửa. "Của mình" là chữ khi cấu hình cho người khác; tab lọc cá nhân trong danh sách ghi "Của tôi". |
+| Phụ trách thêm | Cho một người thấy dữ liệu của phòng khác như phòng của mình, theo phạm vi vai trò của họ. Đặt ở nút **Quản lý** của phòng đó. |
+| Uỷ quyền | Giao tạm cho đồng nghiệp những gì vai trò của mình làm được trên dữ liệu của phòng, tối đa 30 ngày. |
 | Contact, hồ sơ khách | Hồ sơ của một khách hàng (cá nhân hoặc doanh nghiệp). |
 | Người phụ trách | Nhân viên chăm sóc lâu dài một khách hàng. Mỗi khách có một người phụ trách. |
 | Chưa xác nhận / đã xác nhận | Khách mới tạo là **chưa xác nhận**; thành **đã xác nhận** khi có Opportunity trong CRM. |

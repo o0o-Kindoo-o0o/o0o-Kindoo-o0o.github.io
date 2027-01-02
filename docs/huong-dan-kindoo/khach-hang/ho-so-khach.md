@@ -22,7 +22,7 @@ Hồ sơ gồm các phần, từ trên xuống:
 | **Nơi làm việc** (khách cá nhân) / **Người liên hệ** (khách doanh nghiệp) | Quan hệ người – doanh nghiệp, kèm chức vụ |
 | **Lịch sử người phụ trách** | Ai phụ trách khách từ lúc nào, vì sao (**Tạo tay**, **Nhập file**, **Manager gán**, **Manager chuyển**, **Duyệt yêu cầu chuyển**, **Gộp hồ sơ**…) |
 | **Lịch sử liên kết** | Các lần xác nhận, quyết định về hồ sơ cùng MST: ai quyết, lúc nào, lý do |
-| **Lịch sử thông tin hồ sơ** | Ai sửa thông tin gì, ai ẩn hay hiện lại khách, lúc nào, và nhờ quyền nào, ví dụ "quyền: Của mình", "quyền: Trưởng phòng Phòng Kinh doanh", "quyền: ngoại lệ do Bảo cấp, đến 31/12/2026". Thay đổi từ trước khi có tính năng này không có dòng quyền. **Số nhà/đường**, **Ngày sinh** chỉ ghi "đã đổi", không ghi giá trị |
+| **Lịch sử thông tin hồ sơ** | Ai sửa thông tin gì, ai ẩn hay hiện lại khách, lúc nào, và nhờ quyền nào, ví dụ "quyền: Của mình", "quyền: vai trò Trưởng phòng, phạm vi Phòng mình và phòng con", "quyền: uỷ quyền từ Tuấn". Thay đổi từ trước khi có tính năng này không có dòng quyền. **Số nhà/đường**, **Ngày sinh** chỉ ghi "đã đổi", không ghi giá trị |
 | **Hồ sơ đã gộp vào đây** | Các hồ sơ đã gộp vào hồ sơ này: ai gộp, lúc nào, những gì đã chuyển sang, thông tin nào bỏ |
 | **Lần gặp khách và bàn giao** | Khi người khác gặp đúng khách này (ví dụ nhập trùng số lúc tạo khách), kèm ghi chú bàn giao. Chỉ người phụ trách, trưởng phòng, quản trị viên thấy |
 | **Ai đã mở hồ sơ** | 50 lượt gần nhất: ai đã mở hồ sơ, ai đã bấm **Hiện**, ai bị từ chối. Chỉ người phụ trách, trưởng phòng, quản trị viên thấy |

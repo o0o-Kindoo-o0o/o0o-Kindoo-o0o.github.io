@@ -6,7 +6,7 @@ sidebar_position: 5
 
 **Ai dùng được:** trưởng phòng, trưởng đội, quản trị viên.
 
-Trưởng phòng thấy Lead và Opportunity của mọi người trong phòng mình và các phòng con, và làm được những việc nhân viên không tự làm: giao Lead, khôi phục Lead đã loại, lùi bước, sửa nguồn khách, duyệt yêu cầu chuyển phụ trách.
+Trưởng phòng có [vai trò](../to-chuc/vai-tro.md#trưởng-phòng-làm-được-gì) đặt **Phòng mình và phòng con** thấy Lead và Opportunity của mọi người trong phòng mình và các phòng con, và làm được những việc nhân viên không tự làm: giao Lead, khôi phục Lead đã loại, lùi bước, sửa nguồn khách, duyệt yêu cầu chuyển phụ trách.
 
 Ví dụ với sơ đồ ở [Phòng ban](../to-chuc/phong-ban.md): Phạm Minh Tuấn (trưởng Nhóm Kinh doanh 1) quản lý Lead của Nguyễn Văn An và Võ Thị Bình. Đỗ Thanh Hải (trưởng Nhóm Kinh doanh 2) quản lý Lead của Hoàng Thị Cúc. Lê Thị Hồng (trưởng Phòng Kinh doanh) quản lý cả hai nhóm.
 

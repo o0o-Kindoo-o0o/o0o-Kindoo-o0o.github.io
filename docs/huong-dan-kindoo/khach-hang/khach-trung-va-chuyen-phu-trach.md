@@ -133,7 +133,7 @@ Không gộp được thì hộp báo lý do, ví dụ "Hai hồ sơ khác loạ
 
 ## Chuyển người phụ trách
 
-**Ai làm:** trưởng phòng (trong phạm vi phòng mình), quản trị viên. Người phụ trách không tự chuyển khách của mình được.
+**Ai làm:** trưởng phòng hoặc người có vai trò đặt phạm vi phòng ở Khách hàng, kèm quyền chuyển người phụ trách (trong phạm vi phòng mình); quản trị viên. Người phụ trách không tự chuyển khách của mình được.
 
 ### Một khách
 
